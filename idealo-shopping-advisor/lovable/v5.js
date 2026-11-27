@@ -1,0 +1,18 @@
+// v5: live-by-default + whole-catalogue search
+let LIVE_KEY=null;
+const OFFCAT=t=>!/(wasch|washing|washer|dryer|trockner|laundry|machine|\bkg\b|\d\s*kg|why|cheaper|quiet|steam|budget|start over|compare|actually|slim|standard|people|family|household|energy|noise|db\b|spin|capacity|niche|recommend)/i.test(t);
+function setLiveLabel(txt,ok){$('src').textContent=txt;$('src').style.background=ok?'#d9f2df':'#ffe2cc';$('src').style.color=ok?'#0d4d1f':'#8a3a00'}
+async function liveCall(tool,args){const r=await fetch(window.IDEALO_LIVE.url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tool,arguments:args})});const j=await r.json();if(!j.ok)throw new Error(j.error||('HTTP '+r.status));return j}
+const tCET=iso=>new Date(iso).toLocaleTimeString('de-DE',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit'})+' CET';
+function liveGrid(items,title){$('pcount').textContent=title;$('pgrid').innerHTML=items.map(r=>`<div class="tile" onclick="ev('product_click',{ref:'live'});window.open('${esc(r.url)}','_blank')"><img loading="lazy" src="${esc(r.imageUrl||r.image||'')}" alt=""><div class="tn">${esc(r.name)}</div>
+ <div class="stars">${(r.userReviewsSummary||{}).averageRating!=null?'★ '+r.userReviewsSummary.averageRating+' <span style="color:#5a6b7b">('+r.userReviewsSummary.totalReviewCount+')</span>':'<span style="color:#9aa">noch keine Bewertung</span>'}</div>
+ <div class="tp"><small>ab </small>${esc(String(r.price||'').replace(/\u00a0/g,' '))}</div><div class="tsp">${r.totalOfferCount||'–'} Angebote · <span style="color:#1a8a3a;font-weight:700">LIVE</span></div><div class="tb">Preisvergleich</div></div>`).join('')}
+async function genericSearch(text){addMsg(esc(text),'msg user');const t=addMsg('<span class="typing">Searching the whole idealo catalogue live…</span>');ev('generic_search',{text});
+ const m=text.toLowerCase().match(/(?:under|unter|bis|max|below)\s*€?\s*(\d{2,5})/);const filters={availableOnly:true};if(m)filters.maxPrice=+m[1];
+ try{const q=text.replace(/(?:under|unter|bis|max|below)\s*€?\s*\d{2,5}\s*(€|euro|eur)?/i,'').trim()||text;const j=await liveCall('search_products',{query:q,country:'DE',filters});const res=(j.data.results||[]);
+  t.remove();setLiveLabel(`Live · fetched ${tCET(j.fetched_at)} from idealo MCP · whole catalogue`,true);liveGrid(res,`${res.length} Live-Ergebnisse für „${q}“`);
+  const cats=(j.data.availableCategories||[]).slice(0,4).map(c=>c.categoryName+' ('+c.amount+')').join(', ');
+  addMsg(`<div class="who">Advisor</div>Live idealo results for “${esc(q)}”${filters.maxPrice?' under '+eur(filters.maxPrice):''} — ${res.length} products, fetched ${tCET(j.fetched_at)}.${cats?'<div class="why">Top categories: '+esc(cats)+'</div>':''}
+  <table style="margin-top:8px">${res.slice(0,8).map(r=>`<tr><td>${r.imageUrl?`<img src="${esc(r.imageUrl)}" style="height:44px">`:''}</td><td><b>${esc(r.name)}</b><div class="sub">${r.totalOfferCount||'–'} offers${(r.userReviewsSummary||{}).averageRating!=null?' · ★ '+r.userReviewsSummary.averageRating:''}</div></td><td style="white-space:nowrap"><b>${esc(String(r.price||'').replace(/\u00a0/g,' '))}</b></td><td><a class="btn sm" style="text-decoration:none" target="_blank" href="${esc(r.url)}" onclick="ev('offer_click',{outbound:'idealo'})">Zum Preisvergleich</a></td></tr>`).join('')}</table>
+  <div class="why">Deep advice (clarifying questions, scoring, buy/wait verdict) is tuned for the washing machine pilot; other categories get live search + price comparison.</div>`)}
+ catch(e){t.remove();addMsg(`<div class="who">Advisor</div><div class="note">Live search unavailable (${esc(e.message)}). The offline snapshot only covers washing machines (27 Nov 2026 18:03 CET).</div>`)}}

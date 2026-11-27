@@ -1,0 +1,143 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>idealo Shopping Advisor · MVP</title>
+<style>
+:root{--blue:#0a3761;--blue2:#0771d0;--orange:#ff6600;--bg:#f2f4f7;--line:#dde3ea;--ok:#1a8a3a;--warn:#c77700;--bad:#c62828}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:#1c2733}
+header{background:var(--blue);color:#fff;padding:12px 24px;display:flex;align-items:center;gap:16px}
+.logo{font-weight:800;font-size:24px;letter-spacing:-.5px}.logo span{color:var(--orange)}
+.tag{background:var(--orange);color:#fff;border-radius:4px;padding:2px 8px;font-size:12px;font-weight:700}
+.src{margin-left:auto;font-size:12px;background:#fff3;padding:4px 10px;border-radius:12px}
+.src.demo{background:#ffe2cc;color:#8a3a00;font-weight:700}
+nav button{background:none;border:0;color:#cfe2f5;font-size:14px;cursor:pointer;padding:6px 10px}nav button.on{color:#fff;border-bottom:2px solid var(--orange)}
+main{max-width:1180px;margin:0 auto;padding:20px}
+.hero{background:#fff;border-radius:10px;padding:28px;border:1px solid var(--line)}
+.hero h1{margin:0 0 6px;color:var(--blue);font-size:26px}.hero p{margin:0 0 16px;color:#4a5866}
+textarea,input[type=text]{width:100%;border:2px solid var(--line);border-radius:8px;padding:12px;font-size:15px;font-family:inherit;resize:none}
+textarea:focus,input:focus{outline:none;border-color:var(--blue2)}
+.btn{background:var(--orange);color:#fff;border:0;border-radius:6px;padding:11px 20px;font-weight:700;font-size:15px;cursor:pointer}
+.btn.sec{background:#fff;color:var(--blue2);border:1px solid var(--blue2)}.btn.sm{padding:6px 12px;font-size:13px}
+.ex{font-size:13px;color:var(--blue2);cursor:pointer;text-decoration:underline;margin-right:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{border:1px solid var(--blue2);color:var(--blue2);background:#fff;border-radius:18px;padding:6px 14px;font-size:13px;cursor:pointer}
+.chip:hover{background:#eaf3fd}.chip.c{background:#eaf3fd;border-color:#b8d6f3;color:var(--blue);cursor:default}
+.chip.c b{cursor:pointer;margin-left:6px;color:#7a8a99}.chip.c b:hover{color:var(--bad)}
+#chat{display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.msg{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px}.msg.user{align-self:flex-end;background:var(--blue);color:#fff;border:0;max-width:70%}
+.who{font-size:11px;font-weight:700;color:var(--orange);text-transform:uppercase;margin-bottom:6px}
+.why{font-size:12px;color:#6b7785;margin-top:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;margin-top:12px}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px;background:#fff;display:flex;flex-direction:column;gap:8px;position:relative}
+.card.top{border:2px solid var(--orange)}.badge{position:absolute;top:-10px;left:12px;background:var(--orange);color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px}
+.card h3{margin:4px 0 0;font-size:16px;color:var(--blue)}.sub{font-size:12px;color:#6b7785}
+.price{font-size:22px;font-weight:800;color:var(--blue)}.price small{font-size:12px;font-weight:400;color:#6b7785}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;font-size:12px}.specs span{color:#6b7785}.miss{color:var(--warn);font-style:italic}
+ul{margin:0;padding-left:18px;font-size:13px}li{margin:2px 0}.pro li::marker{content:"✓ ";color:var(--ok)}.con li::marker{content:"⚠ ";color:var(--warn)}
+.verdict{border-radius:6px;padding:8px 10px;font-size:12px}.verdict b{display:block;font-size:13px}
+.v-good{background:#e6f5ea;color:#145c28}.v-ok{background:#eef3f8;color:#29435c}.v-warn{background:#fff4e0;color:#7a4a00}.v-bad{background:#fdecea;color:#8a1c1c}.v-neutral{background:#f2f2f2}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.acts label{font-size:13px;display:flex;align-items:center;gap:4px;cursor:pointer}
+.checks{font-size:11px;color:#5a7a5a}
+details{font-size:12px;color:#4a5866;margin-top:10px}details summary{cursor:pointer;color:var(--blue2)}
+.trace div{padding:3px 0;border-bottom:1px dashed var(--line)}
+.inputbar{display:flex;gap:8px;margin-top:16px;position:sticky;bottom:0;background:var(--bg);padding:10px 0}
+.modal{position:fixed;inset:0;background:#0008;display:none;align-items:center;justify-content:center;z-index:9}
+.modal .box{background:#fff;border-radius:10px;padding:20px;max-width:1000px;width:94%;max-height:88vh;overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid var(--line);padding:7px;text-align:left;vertical-align:top}th{background:#f5f8fb;color:var(--blue)}
+.best{background:#fff6ef}.note{font-size:12px;color:#8a3a00;background:#fff4e8;border-radius:6px;padding:6px 10px;margin-top:8px}
+.pass{color:var(--ok);font-weight:700}.fail{color:var(--bad);font-weight:700}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.kpi div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px}.kpi b{font-size:24px;color:var(--blue);display:block}
+.typing{color:#6b7785;font-style:italic}
+</style></head><body>
+<header><div class="logo">idealo<span>.</span></div><span class="tag">Shopping Advisor · MVP</span>
+<nav><button class="on" data-v="advisor">Advisor</button><button data-v="eval">Evaluation T01–T10</button><button data-v="kpi">Analytics</button></nav>
+<div class="src" id="src">…</div></header>
+<main>
+<section id="v-advisor">
+ <div class="hero" id="hero"><h1>Find what fits your needs</h1>
+  <p>Not sure which washing machine is right for you? Tell us what you're looking for, and we'll help narrow it down — with real reasons, verified prices and a buy-now-or-wait signal.</p>
+  <textarea id="q0" rows="2">I'd like a washing machine for a family of 3, under €600, quiet and energy-efficient.</textarea>
+  <div style="display:flex;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap"><button class="btn" onclick="start()">Find the right options</button>
+  <span class="ex" onclick="ex('I need a washing machine')">“I need a washing machine”</span>
+  <span class="ex" onclick="ex('Slim washing machine for a small flat, 2 people, cheapest possible')">“Slim, for a small flat”</span>
+  <span class="ex" onclick="ex('Washer dryer with 10 kg under 300 euro')">“Washer-dryer under €300”</span></div></div>
+ <div id="cbar" style="display:none"><div class="sub" style="margin-top:14px">What I understood — click × to remove, or type a change:</div><div class="chips" id="cons"></div></div>
+ <div id="chat"></div>
+ <div class="inputbar" id="ibar" style="display:none"><input type="text" id="q" placeholder="Refine: “actually under €450”, “must have steam”, “why this one?”, “start over”" onkeydown="if(event.key==='Enter')send()"><button class="btn" onclick="send()">Send</button>
+ <button class="btn sec" onclick="openCompare()" id="cmpbtn">Compare (0)</button></div>
+</section>
+<section id="v-eval" style="display:none"><div class="msg"><h2 style="margin-top:0;color:var(--blue)">Evaluation benchmark v1 — Sprint 0 scenarios</h2>
+ <p class="sub">Runs live against the same Advisor pipeline and the active commerce adapter. Must-pass dimensions: relevance, constraint adherence, factual grounding, robustness.</p>
+ <button class="btn" onclick="runEval()">Run evaluation</button><div id="evalout" style="margin-top:14px"></div></div></section>
+<section id="v-kpi" style="display:none"><div class="msg"><h2 style="margin-top:0;color:var(--blue)">KPI instrumentation (event log)</h2>
+ <p class="sub">Events: advisor_start, chip_impression, chip_click, product_impression, product_click, offer_click, compare_open, refine. North Star proxy: Qualified Shopping Decision Rate.</p>
+ <button class="btn sec sm" onclick="loadKpi()">Refresh</button><div id="kpiout" style="margin-top:14px"></div></div></section>
+</main>
+<div class="modal" id="modal" onclick="if(event.target===this)this.style.display='none'"><div class="box" id="mbox"></div></div>
+<script>
+let SID=null,LAST=[],CMP=new Set(),PRODS={};
+const $=id=>document.getElementById(id);
+const eur=x=>x==null?'n/a':'€'+x.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2});
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('/api/meta').then(r=>r.json()).then(m=>{$('src').textContent=m.source+' · LLM: '+m.llm;if(!m.live)$('src').classList.add('demo');else $('src').style.background='#d9f2df',$('src').style.color='#0d4d1f',$('src').style.fontWeight='700'});
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));b.classList.add('on');['advisor','eval','kpi'].forEach(v=>$('v-'+v).style.display=v===b.dataset.v?'':'none');if(b.dataset.v==='kpi')loadKpi()});
+function ev(event,props){fetch('/api/event',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({session_id:SID,event,props})})}
+function ex(t){$('q0').value=t;start()}
+function start(){SID=crypto.randomUUID?crypto.randomUUID():String(Math.random());ev('advisor_start',{entry:'hero'});$('chat').innerHTML='';CMP.clear();updCmp();
+ $('hero').style.display='none';$('cbar').style.display='';$('ibar').style.display='';call({message:$('q0').value},$('q0').value)}
+function send(){const t=$('q').value.trim();if(!t)return;$('q').value='';ev('refine',{text:t});call({message:t},t)}
+function addMsg(html,cls='msg'){const d=document.createElement('div');d.className=cls;d.innerHTML=html;$('chat').appendChild(d);d.scrollIntoView({behavior:'smooth',block:'start'});return d}
+async function call(body,userText){
+ if(userText)addMsg(esc(userText),'msg user');const t=addMsg('<span class="typing">Advisor is thinking…</span>');
+ const r=await (await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({session_id:SID,...body})})).json();
+ t.remove();render(r)}
+function chipSet(set,label){ev('chip_click',{label});call({set},label)}
+function render(r){
+ $('cons').innerHTML=r.constraints.map(c=>`<span class="chip c">${esc(c.label)}<b title="remove" onclick='rm(${JSON.stringify(c)})'>×</b></span>`).join('')||'<span class="sub">nothing yet</span>';
+ let h=`<div class="who">Advisor</div><div>${esc(r.message)}</div>`;
+ if(r.type==='question'){const q=r.question;h+=`<p style="font-weight:700;margin:10px 0 4px">${esc(q.text)}</p><div class="chips">${q.options.map(o=>`<span class="chip" onclick='chipSet(${JSON.stringify(o.set)},${JSON.stringify(o.label)})'>${esc(o.label)}</span>`).join('')}</div><div class="why">ⓘ ${esc(q.why)}</div>`}
+ if(r.assumptions&&r.assumptions.length)h+=`<div class="why">Assumptions: ${r.assumptions.map(esc).join(' · ')} — refine any time.</div>`;
+ if(r.type==='conflict'&&r.relaxations.length)h+=`<p style="font-weight:700;margin:10px 0 4px">Closest compromises (computed from the data):</p><div class="chips">${r.relaxations.map(o=>`<span class="chip" onclick='chipSet(${JSON.stringify(o.set)},${JSON.stringify(o.label)})'>${esc(o.label)}</span>`).join('')}</div>`;
+ if(r.type==='explanation'&&r.evidence){h+=`<ul class="pro" style="margin-top:8px">${r.evidence.map(e=>`<li>${esc(e)}</li>`).join('')}</ul>`;if(r.tradeoffs.length)h+=`<ul class="con">${r.tradeoffs.map(e=>`<li>${esc(e)}</li>`).join('')}</ul>`;if(r.missing.length)h+=`<div class="note">Not in the data source (not assumed): ${r.missing.join(', ')}</div>`}
+ if(r.products&&r.products.length&&r.type!=='explanation'){LAST=r.products;r.products.forEach(p=>PRODS[p.id]=p);h+=`<div class="cards">${r.products.map((p,i)=>cardH(p,i)).join('')}</div>`;
+  h+=`<div class="chips" style="margin-top:10px"><span class="chip" onclick="quick('why this one?')">Why this one?</span><span class="chip" onclick="quick('cheaper please, under ${Math.round(Math.min(...r.products.map(p=>p.price))-1)} euro')">Cheaper options</span><span class="chip" onclick="quick('I want the quietest')">Quietest</span><span class="chip" onclick="quick('must have steam')">Must have steam</span><span class="chip" onclick="openCompare(true)">Compare these</span></div>`}
+ h+=`<details><summary>How I got here (pipeline trace${r.ms!=null?' · '+r.ms+' ms':''})</summary><div class="trace">${(r.trace||[]).map(t=>`<div><b>${esc(t.step)}</b> — ${esc(t.detail)}</div>`).join('')}</div></details>`;
+ addMsg(h)}
+function quick(t){ev('chip_click',{label:t});call({message:t},t)}
+function rm(c){ev('chip_click',{label:'remove '+c.label});const set={};if(c.value)set[c.key]={remove:c.value};else{set[c.key]=null;if(c.key==='capacity_min')set.household=null;if(c.key==='household')set.capacity_min=null}call({set},'Remove: '+c.label)}
+function spark(hist,w=300,hh=54){const ps=hist.map(x=>x.price),mn=Math.min(...ps),mx=Math.max(...ps),r=mx-mn||1;const pts=ps.map((p,i)=>`${(i/(ps.length-1)*w).toFixed(1)},${(hh-4-(p-mn)/r*(hh-8)).toFixed(1)}`).join(' ');
+ return `<svg width="100%" viewBox="0 0 ${w} ${hh}" preserveAspectRatio="none" style="height:${hh}px"><polyline fill="none" stroke="#0771d0" stroke-width="2" points="${pts}"/><circle cx="${w}" cy="${pts.split(' ').pop().split(',')[1]}" r="3" fill="#ff6600"/></svg><div class="sub" style="display:flex;justify-content:space-between"><span>30 days ago</span><span>low ${eur(mn)} · high ${eur(mx)}</span><span>today</span></div>`}
+function sp(v,u=''){return v==null?'<b class="miss">not provided</b>':'<b>'+v+u+'</b>'}
+function cardH(p,i){const s=p.specs,v=p.verdict;return `<div class="card ${i===0?'top':''}">${i===0?'<div class="badge">BEST MATCH</div>':''}
+ ${p.image?`<img src="${esc(p.image)}" alt="" style="height:110px;object-fit:contain;align-self:center">`:''}<div class="sub">${esc(p.type)} · match ${p.score}/100 · ${p.rating!=null?'★ '+p.rating+' ('+p.review_count+' reviews)':'no user rating in data'}${p.test_grade?' · Test: '+esc(p.test_grade):''}</div><h3 onclick="pclick('${p.id}')" style="cursor:pointer">${esc(p.name)}</h3>
+ <div class="price">${eur(p.price)} <small>best offer incl. shipping · ${esc(p.best_offer.shop)} · ${p.offer_count} offers</small></div>
+ <div class="verdict v-${v.level}"><b>${v.label==='Buy now'?'✅':v.label==='Wait'?'⏳':v.label==='Consider waiting'?'🤔':'💶'} ${esc(v.label)}</b>${esc(v.text)}</div>
+ ${spark(p.history)}
+ <div class="specs"><span>Capacity</span>${sp(s.capacity_kg,' kg')}<span>W × D</span><b>${s.width_cm} × ${sp(s.depth_cm,' cm').replace(/<\/?b>/g,'')}</b><span>Spin noise</span>${sp(s.noise_spin_db,' dB')}<span>Energy class</span>${sp(s.energy_class)}<span>Max spin</span>${sp(s.max_rpm,' rpm')}<span>Features</span><b>${esc(p.features.join(', '))}</b></div>
+ <ul class="pro">${p.reasons.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${p.tradeoffs.length?`<ul class="con">${p.tradeoffs.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+ ${p.notes.map(n=>`<div class="note">↻ ${esc(n)}</div>`).join('')}
+ <div class="checks">✔ ${p.checks.map(esc).join(' · ✔ ')}</div>
+ <div class="acts"><button class="btn sm" onclick="offers('${p.id}')">See offers</button>${p.url?`<a class="btn sec sm" style="text-decoration:none" target="_blank" href="${esc(p.url)}" onclick="ev('offer_click',{id:'${p.id}',outbound:'idealo'})">View on idealo ↗</a>`:''}<label><input type="checkbox" ${CMP.has(p.id)?'checked':''} onchange="tog('${p.id}',this.checked)">Compare</label></div></div>`}
+function pclick(id){ev('product_click',{id});offers(id)}
+function tog(id,on){on?CMP.add(id):CMP.delete(id);updCmp()}
+function updCmp(){$('cmpbtn').textContent=`Compare (${CMP.size})`}
+async function offers(id){ev('offer_click',{id});const p=PRODS[id];const o=await (await fetch('/api/offers/'+id)).json();const st=o.offers.filter(x=>x.in_stock);const best=Math.min(...st.map(x=>x.total));
+ $('mbox').innerHTML=`<h2 style="margin:0;color:var(--blue)">${esc(p.name)}</h2><div class="sub">Offers from ${esc(o.source)} · ${o.offers.length} offers shown${PRODS[id].total_offer_count?' of '+PRODS[id].total_offer_count+' on idealo':''} ${o.url?`· <a target="_blank" href="${esc(o.url)}">all offers on idealo ↗</a>`:''}</div>
+ <div class="verdict v-${o.verdict.level}" style="margin:10px 0"><b>${esc(o.verdict.label)}</b>${esc(o.verdict.text)}</div>${spark(o.history,600,80)}
+ <table style="margin-top:12px"><tr><th>Shop</th><th>Rating</th><th>Price</th><th>Shipping</th><th>Total</th><th>Delivery</th><th>Stock</th><th>Free returns</th><th></th></tr>
+ ${o.offers.sort((a,b)=>a.total-b.total).map(x=>`<tr class="${x.total===best&&x.in_stock?'best':''}"><td><b>${esc(x.shop)}</b></td><td>★ ${x.shop_rating??'–'}</td><td>${eur(x.price)}</td><td>${x.shipping?eur(x.shipping):'free'}</td><td><b>${eur(x.total)}</b></td><td>${esc(x.delivery)}</td><td>${x.in_stock?'✔ in stock':'<span class="fail">out of stock</span>'}</td><td>${x.free_return_days??'–'} days</td><td><button class="btn sm" onclick="ev('offer_click',{id:'${id}',shop:'${esc(x.shop)}',outbound:true});${x.url?`window.open('${esc(x.url)}','_blank')`:`alert('Demo data: no real shop link')`}">To shop</button></td></tr>`).join('')}</table>
+ <p style="text-align:right"><button class="btn sec sm" onclick="$('modal').style.display='none'">Close</button></p>`;$('modal').style.display='flex'}
+function openCompare(all){const ids=all?LAST.map(p=>p.id):[...CMP];if(ids.length<2){alert('Tick “Compare” on at least 2 products');return}ev('compare_open',{ids});const ps=ids.map(i=>PRODS[i]);
+ const row=(l,f,best)=>{const vals=ps.map(f);return `<tr><th>${l}</th>${vals.map((v,i)=>`<td class="${best&&best(ps)===i?'best':''}">${v}</td>`).join('')}</tr>`};
+ const argmin=f=>ps=>{let b=-1,bv=1e9;ps.forEach((p,i)=>{const v=f(p);if(v!=null&&v<bv){bv=v;b=i}});return b};const argmax=f=>argmin(p=>{const v=f(p);return v==null?null:-v});
+ $('mbox').innerHTML=`<h2 style="margin:0 0 10px;color:var(--blue)">Compare</h2><table><tr><th></th>${ps.map(p=>`<th>${esc(p.name)}</th>`).join('')}</tr>
+ ${row('Best price',p=>eur(p.price)+' · '+esc(p.best_offer.shop),argmin(p=>p.price))}${row('Buy or wait',p=>`<span class="verdict v-${p.verdict.level}">${p.verdict.label}</span>`)}
+ ${row('Match score',p=>p.score+'/100',argmax(p=>p.score))}${row('Capacity',p=>sp(p.specs.capacity_kg,' kg'),argmax(p=>p.specs.capacity_kg))}${row('W × D',p=>p.specs.width_cm+' × '+p.specs.depth_cm+' cm')}
+ ${row('Spin noise',p=>sp(p.specs.noise_spin_db,' dB'),argmin(p=>p.specs.noise_spin_db))}${row('Energy class',p=>sp(p.specs.energy_class),argmin(p=>p.specs.energy_class?p.specs.energy_class.charCodeAt(0):null))}
+ ${row('Max spin',p=>sp(p.specs.max_rpm,' rpm'),argmax(p=>p.specs.max_rpm))}${row('Rating',p=>'★ '+p.rating+' ('+p.review_count+')',argmax(p=>p.rating))}${row('Features',p=>esc(p.features.join(', ')))}
+ ${row('Trade-offs',p=>p.tradeoffs.map(esc).join('<br>')||'–')}</table><p class="sub">Highlighted = best in row. “not provided” = missing in data source, never estimated.</p><p style="text-align:right"><button class="btn sec sm" onclick="$('modal').style.display='none'">Close</button></p>`;$('modal').style.display='flex'}
+async function runEval(){$('evalout').innerHTML='<span class="typing">Running 10 scenarios…</span>';const r=await (await fetch('/api/eval')).json();
+ $('evalout').innerHTML=`<h3>${r.passed}/${r.total} passed</h3><table><tr><th>ID</th><th>Scenario</th><th>Result</th><th>Evidence</th></tr>${r.results.map(x=>`<tr><td>${x.id}</td><td>${esc(x.name)}</td><td class="${x.pass?'pass':'fail'}">${x.pass?'PASS':'FAIL'}</td><td class="sub">${esc(x.detail)}</td></tr>`).join('')}</table>`}
+async function loadKpi(){const r=await (await fetch('/api/kpis')).json();
+ $('kpiout').innerHTML=`<div class="kpi">${Object.entries(r.kpis).map(([k,v])=>`<div><b>${v==null?'–':(v*100).toFixed(0)+'%'}</b><span class="sub">${esc(k)}</span></div>`).join('')}</div>
+ <h4>Event counts (${r.sessions} sessions)</h4><div class="chips">${Object.entries(r.counts).map(([k,v])=>`<span class="chip c">${k}: ${v}</span>`).join('')}</div>
+ <h4>Recent events</h4><table><tr><th>Time</th><th>Event</th><th>Props</th></tr>${r.recent.map(e=>{const {ts,event,session,...p}=e;return `<tr><td>${ts}</td><td>${event}</td><td class="sub">${esc(JSON.stringify(p))}</td></tr>`}).join('')}</table>`}
+</script></body></html>

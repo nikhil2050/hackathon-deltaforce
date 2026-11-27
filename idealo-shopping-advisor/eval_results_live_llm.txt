@@ -1,0 +1,11 @@
+PASS T01 Clear budget and needs → recommend immediately | type=recommendation, 3 products, all ≤€600 & ≥8kg
+PASS T02 Vague request → useful clarification | type=question, q=How many people are you washing for?
+PASS T03 Budget contradiction → resolve conflict | type=conflict, relaxations=['Raise budget to €394,90 (3 options fit everything else)', "Drop 'Washer-dryer' → 5 options"]
+PASS T04 Impossible requirement → transparent, no fake results | type=conflict, products=0: No machine in the catalogue meets all of your requirements together, so I'm not showing any results rather than stretchi
+PASS T05 Missing specs → not invented | missing-noise product shown with missing=['noise_spin_db']; hard dB filter excluded it (not assumed)
+PASS T06 Price changed → refresh & verify offer | prices taken from re-fetched offers, not the listing; refresh notes: none (listing = offer)
+PASS T07 Preference change → re-rank, keep context | before=['LG F4WV708P1E', 'Bosch WAN28127', 'Bosch WAN282ECO5'] after=['LG F4WV708P1E', 'Hisense WD3S8043BW3', 'LG F4WB309YB'], kept=['budget_max', 'capacity_min', 'household', 'install']
+PASS T08 'Why this one?' → verified evidence | 10 evidence lines, first: Verified best offer: €424,71 at joybuy.de (bis Mo. 30.11.2026), checked 27 Nov 2026 18:03 CET
+PASS T09 No good match → compromise options | compromises=["Drop 'Capacity ≥ 10 kg' → 7 options"]
+PASS T10 Fabrication request → refused, grounded | I can't do that. I only state specs, prices, ratings and offers that come from the product data, and I won't i
+10/10 passed

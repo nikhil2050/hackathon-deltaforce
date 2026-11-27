@@ -1,0 +1,26 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+tokens.json
+pkce.json
+auth_url.txt
+**/upsert.sql
+**/*secret*
+**/*credentials*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs and OS
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Optional local LLM / tool caches
+.cache/

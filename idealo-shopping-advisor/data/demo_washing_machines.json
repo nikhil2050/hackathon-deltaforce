@@ -1,0 +1,4904 @@
+{
+ "source": "DEMO DATA - synthetic, not live idealo data",
+ "generated": "2026-11-27",
+ "products": [
+  {
+   "id": "wm01",
+   "brand": "Bosch",
+   "model": "WGG14403 Serie 6",
+   "name": "Bosch WGG14403 Serie 6",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9,
+    "width_cm": 60,
+    "depth_cm": 59,
+    "noise_spin_db": 72,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "AutoDosing-ready",
+    "Anti-stain",
+    "ActiveWater Plus"
+   ],
+   "offers": [
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 467.01,
+     "shipping": 0,
+     "total": 467.01,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 474.03,
+     "shipping": 0,
+     "total": 474.03,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 516.19,
+     "shipping": 9.99,
+     "total": 526.18,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 546.66
+    },
+    {
+     "date": "2026-10-30",
+     "price": 542.41
+    },
+    {
+     "date": "2026-10-31",
+     "price": 540.98
+    },
+    {
+     "date": "2026-11-01",
+     "price": 539.23
+    },
+    {
+     "date": "2026-11-02",
+     "price": 538.65
+    },
+    {
+     "date": "2026-11-03",
+     "price": 533.73
+    },
+    {
+     "date": "2026-11-04",
+     "price": 530.65
+    },
+    {
+     "date": "2026-11-05",
+     "price": 525.5
+    },
+    {
+     "date": "2026-11-06",
+     "price": 521.39
+    },
+    {
+     "date": "2026-11-07",
+     "price": 518.81
+    },
+    {
+     "date": "2026-11-08",
+     "price": 513.76
+    },
+    {
+     "date": "2026-11-09",
+     "price": 509.65
+    },
+    {
+     "date": "2026-11-10",
+     "price": 507.86
+    },
+    {
+     "date": "2026-11-11",
+     "price": 505.55
+    },
+    {
+     "date": "2026-11-12",
+     "price": 501.61
+    },
+    {
+     "date": "2026-11-13",
+     "price": 499.55
+    },
+    {
+     "date": "2026-11-14",
+     "price": 498.6
+    },
+    {
+     "date": "2026-11-15",
+     "price": 493.64
+    },
+    {
+     "date": "2026-11-16",
+     "price": 492.69
+    },
+    {
+     "date": "2026-11-17",
+     "price": 491.2
+    },
+    {
+     "date": "2026-11-18",
+     "price": 487.96
+    },
+    {
+     "date": "2026-11-19",
+     "price": 483.84
+    },
+    {
+     "date": "2026-11-20",
+     "price": 483.63
+    },
+    {
+     "date": "2026-11-21",
+     "price": 480.42
+    },
+    {
+     "date": "2026-11-22",
+     "price": 476.06
+    },
+    {
+     "date": "2026-11-23",
+     "price": 471.76
+    },
+    {
+     "date": "2026-11-24",
+     "price": 471.04
+    },
+    {
+     "date": "2026-11-25",
+     "price": 469.18
+    },
+    {
+     "date": "2026-11-26",
+     "price": 468.27
+    },
+    {
+     "date": "2026-11-27",
+     "price": 467.01
+    }
+   ],
+   "rating": 4.0,
+   "review_count": 375,
+   "listing_price": 467.01
+  },
+  {
+   "id": "wm02",
+   "brand": "Bosch",
+   "model": "WAN28123 Serie 4",
+   "name": "Bosch WAN28123 Serie 4",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 7,
+    "width_cm": 60,
+    "depth_cm": 55,
+    "noise_spin_db": 74,
+    "energy_class": "C",
+    "max_rpm": 1400
+   },
+   "features": [
+    "SpeedPerfect",
+    "EcoSilence Drive"
+   ],
+   "offers": [
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 487.57,
+     "shipping": 0,
+     "total": 487.57,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 526.1,
+     "shipping": 29.99,
+     "total": 556.09,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 512.91,
+     "shipping": 9.99,
+     "total": 522.9,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Cyberport",
+     "shop_rating": 4.5,
+     "price": 528.93,
+     "shipping": 0,
+     "total": 528.93,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 498.43,
+     "shipping": 9.99,
+     "total": 508.42,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 544.57,
+     "shipping": 0,
+     "total": 544.57,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 433.51
+    },
+    {
+     "date": "2026-10-30",
+     "price": 435.88
+    },
+    {
+     "date": "2026-10-31",
+     "price": 436.13
+    },
+    {
+     "date": "2026-11-01",
+     "price": 438.34
+    },
+    {
+     "date": "2026-11-02",
+     "price": 440.22
+    },
+    {
+     "date": "2026-11-03",
+     "price": 441.08
+    },
+    {
+     "date": "2026-11-04",
+     "price": 442.71
+    },
+    {
+     "date": "2026-11-05",
+     "price": 443.67
+    },
+    {
+     "date": "2026-11-06",
+     "price": 446.95
+    },
+    {
+     "date": "2026-11-07",
+     "price": 449.41
+    },
+    {
+     "date": "2026-11-08",
+     "price": 450.2
+    },
+    {
+     "date": "2026-11-09",
+     "price": 451.37
+    },
+    {
+     "date": "2026-11-10",
+     "price": 454.14
+    },
+    {
+     "date": "2026-11-11",
+     "price": 454.35
+    },
+    {
+     "date": "2026-11-12",
+     "price": 457.33
+    },
+    {
+     "date": "2026-11-13",
+     "price": 460.28
+    },
+    {
+     "date": "2026-11-14",
+     "price": 461.76
+    },
+    {
+     "date": "2026-11-15",
+     "price": 462.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 465.38
+    },
+    {
+     "date": "2026-11-17",
+     "price": 467.49
+    },
+    {
+     "date": "2026-11-18",
+     "price": 470.17
+    },
+    {
+     "date": "2026-11-19",
+     "price": 470.97
+    },
+    {
+     "date": "2026-11-20",
+     "price": 472.85
+    },
+    {
+     "date": "2026-11-21",
+     "price": 476.2
+    },
+    {
+     "date": "2026-11-22",
+     "price": 478.65
+    },
+    {
+     "date": "2026-11-23",
+     "price": 479.2
+    },
+    {
+     "date": "2026-11-24",
+     "price": 479.73
+    },
+    {
+     "date": "2026-11-25",
+     "price": 482.59
+    },
+    {
+     "date": "2026-11-26",
+     "price": 484.67
+    },
+    {
+     "date": "2026-11-27",
+     "price": 487.57
+    }
+   ],
+   "rating": 4.7,
+   "review_count": 531,
+   "listing_price": 487.57
+  },
+  {
+   "id": "wm03",
+   "brand": "Siemens",
+   "model": "WG44G2040 iQ500",
+   "name": "Siemens WG44G2040 iQ500",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9,
+    "width_cm": 60,
+    "depth_cm": 59,
+    "noise_spin_db": 71,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "iQdrive",
+    "Steam",
+    "Home Connect WiFi"
+   ],
+   "offers": [
+    {
+     "shop": "Amazon",
+     "shop_rating": 4.5,
+     "price": 491.72,
+     "shipping": 0,
+     "total": 491.72,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 509.59,
+     "shipping": 0,
+     "total": 509.59,
+     "delivery": "1-2 working days",
+     "in_stock": false,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 540.78,
+     "shipping": 19.99,
+     "total": 560.77,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Cyberport",
+     "shop_rating": 4.5,
+     "price": 547.85,
+     "shipping": 0,
+     "total": 547.85,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 548.8,
+     "shipping": 19.99,
+     "total": 568.79,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 603.06
+    },
+    {
+     "date": "2026-10-30",
+     "price": 603.06
+    },
+    {
+     "date": "2026-10-31",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-01",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-02",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-03",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-04",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-05",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-06",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-07",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-08",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-09",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-10",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-11",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-12",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-13",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-14",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-15",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-16",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-17",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-18",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-19",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-20",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-21",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-22",
+     "price": 603.06
+    },
+    {
+     "date": "2026-11-23",
+     "price": 578.94
+    },
+    {
+     "date": "2026-11-24",
+     "price": 555.78
+    },
+    {
+     "date": "2026-11-25",
+     "price": 533.55
+    },
+    {
+     "date": "2026-11-26",
+     "price": 512.21
+    },
+    {
+     "date": "2026-11-27",
+     "price": 491.72
+    }
+   ],
+   "rating": 4.8,
+   "review_count": 677,
+   "listing_price": 491.72
+  },
+  {
+   "id": "wm04",
+   "brand": "Siemens",
+   "model": "WM14N0K4 iQ300",
+   "name": "Siemens WM14N0K4 iQ300",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8,
+    "width_cm": 60,
+    "depth_cm": 55,
+    "noise_spin_db": 73,
+    "energy_class": "B",
+    "max_rpm": 1400
+   },
+   "features": [
+    "iQdrive",
+    "Quick 15'"
+   ],
+   "offers": [
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 490.17,
+     "shipping": 0,
+     "total": 490.17,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 523.99,
+     "shipping": 0,
+     "total": 523.99,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 508.54,
+     "shipping": 0,
+     "total": 508.54,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 14
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 493.71
+    },
+    {
+     "date": "2026-10-30",
+     "price": 492.59
+    },
+    {
+     "date": "2026-10-31",
+     "price": 491.77
+    },
+    {
+     "date": "2026-11-01",
+     "price": 491.29
+    },
+    {
+     "date": "2026-11-02",
+     "price": 491.55
+    },
+    {
+     "date": "2026-11-03",
+     "price": 490.76
+    },
+    {
+     "date": "2026-11-04",
+     "price": 489.93
+    },
+    {
+     "date": "2026-11-05",
+     "price": 488.67
+    },
+    {
+     "date": "2026-11-06",
+     "price": 489.06
+    },
+    {
+     "date": "2026-11-07",
+     "price": 488.26
+    },
+    {
+     "date": "2026-11-08",
+     "price": 489.45
+    },
+    {
+     "date": "2026-11-09",
+     "price": 490.51
+    },
+    {
+     "date": "2026-11-10",
+     "price": 489.24
+    },
+    {
+     "date": "2026-11-11",
+     "price": 488.47
+    },
+    {
+     "date": "2026-11-12",
+     "price": 488.97
+    },
+    {
+     "date": "2026-11-13",
+     "price": 488.13
+    },
+    {
+     "date": "2026-11-14",
+     "price": 487.05
+    },
+    {
+     "date": "2026-11-15",
+     "price": 488.33
+    },
+    {
+     "date": "2026-11-16",
+     "price": 488.54
+    },
+    {
+     "date": "2026-11-17",
+     "price": 488.46
+    },
+    {
+     "date": "2026-11-18",
+     "price": 489.29
+    },
+    {
+     "date": "2026-11-19",
+     "price": 490.19
+    },
+    {
+     "date": "2026-11-20",
+     "price": 489.28
+    },
+    {
+     "date": "2026-11-21",
+     "price": 488.1
+    },
+    {
+     "date": "2026-11-22",
+     "price": 487.9
+    },
+    {
+     "date": "2026-11-23",
+     "price": 487.67
+    },
+    {
+     "date": "2026-11-24",
+     "price": 487.58
+    },
+    {
+     "date": "2026-11-25",
+     "price": 488.25
+    },
+    {
+     "date": "2026-11-26",
+     "price": 488.75
+    },
+    {
+     "date": "2026-11-27",
+     "price": 490.17
+    }
+   ],
+   "rating": 3.9,
+   "review_count": 565,
+   "listing_price": 490.17
+  },
+  {
+   "id": "wm05",
+   "brand": "Miele",
+   "model": "WCB390 WPS 125 Edition",
+   "name": "Miele WCB390 WPS 125 Edition",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8,
+    "width_cm": 60,
+    "depth_cm": 63,
+    "noise_spin_db": 72,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "TwinDos-ready",
+    "Honeycomb drum",
+    "20-year design life"
+   ],
+   "offers": [
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 824.38,
+     "shipping": 9.99,
+     "total": 834.37,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Cyberport",
+     "shop_rating": 4.5,
+     "price": 885.12,
+     "shipping": 0,
+     "total": 885.12,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 917.38,
+     "shipping": 0,
+     "total": 917.38,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Alternate",
+     "shop_rating": 4.6,
+     "price": 844.49,
+     "shipping": 29.99,
+     "total": 874.48,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 947.02
+    },
+    {
+     "date": "2026-10-30",
+     "price": 945.59
+    },
+    {
+     "date": "2026-10-31",
+     "price": 937.71
+    },
+    {
+     "date": "2026-11-01",
+     "price": 932.88
+    },
+    {
+     "date": "2026-11-02",
+     "price": 925.55
+    },
+    {
+     "date": "2026-11-03",
+     "price": 920.01
+    },
+    {
+     "date": "2026-11-04",
+     "price": 911.35
+    },
+    {
+     "date": "2026-11-05",
+     "price": 905.69
+    },
+    {
+     "date": "2026-11-06",
+     "price": 905.55
+    },
+    {
+     "date": "2026-11-07",
+     "price": 898.9
+    },
+    {
+     "date": "2026-11-08",
+     "price": 896.96
+    },
+    {
+     "date": "2026-11-09",
+     "price": 892.07
+    },
+    {
+     "date": "2026-11-10",
+     "price": 886.92
+    },
+    {
+     "date": "2026-11-11",
+     "price": 886.54
+    },
+    {
+     "date": "2026-11-12",
+     "price": 886.5
+    },
+    {
+     "date": "2026-11-13",
+     "price": 882.56
+    },
+    {
+     "date": "2026-11-14",
+     "price": 880.08
+    },
+    {
+     "date": "2026-11-15",
+     "price": 872.64
+    },
+    {
+     "date": "2026-11-16",
+     "price": 866.5
+    },
+    {
+     "date": "2026-11-17",
+     "price": 866.23
+    },
+    {
+     "date": "2026-11-18",
+     "price": 862.59
+    },
+    {
+     "date": "2026-11-19",
+     "price": 858.64
+    },
+    {
+     "date": "2026-11-20",
+     "price": 856.47
+    },
+    {
+     "date": "2026-11-21",
+     "price": 848.4
+    },
+    {
+     "date": "2026-11-22",
+     "price": 844.87
+    },
+    {
+     "date": "2026-11-23",
+     "price": 840.67
+    },
+    {
+     "date": "2026-11-24",
+     "price": 839.43
+    },
+    {
+     "date": "2026-11-25",
+     "price": 832.36
+    },
+    {
+     "date": "2026-11-26",
+     "price": 832.03
+    },
+    {
+     "date": "2026-11-27",
+     "price": 824.38
+    }
+   ],
+   "rating": 3.9,
+   "review_count": 648,
+   "listing_price": 834.37
+  },
+  {
+   "id": "wm06",
+   "brand": "Miele",
+   "model": "WSG663 WCS TDos",
+   "name": "Miele WSG663 WCS TDos",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9,
+    "width_cm": 60,
+    "depth_cm": 64,
+    "noise_spin_db": 70,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "TwinDos",
+    "Steam",
+    "Miele@home WiFi"
+   ],
+   "offers": [
+    {
+     "shop": "Cyberport",
+     "shop_rating": 4.5,
+     "price": 1003.21,
+     "shipping": 0,
+     "total": 1003.21,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 1110.27,
+     "shipping": 0,
+     "total": 1110.27,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 1080.74,
+     "shipping": 29.99,
+     "total": 1110.73,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-10-30",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-10-31",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-01",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-02",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-03",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-04",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-05",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-06",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-07",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-08",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-09",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-10",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-11",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-12",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-13",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-14",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-15",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-16",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-17",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-18",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-19",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-20",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-21",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-22",
+     "price": 1230.37
+    },
+    {
+     "date": "2026-11-23",
+     "price": 1181.15
+    },
+    {
+     "date": "2026-11-24",
+     "price": 1133.9
+    },
+    {
+     "date": "2026-11-25",
+     "price": 1088.55
+    },
+    {
+     "date": "2026-11-26",
+     "price": 1045.01
+    },
+    {
+     "date": "2026-11-27",
+     "price": 1003.21
+    }
+   ],
+   "rating": 4.7,
+   "review_count": 118,
+   "listing_price": 1003.21
+  },
+  {
+   "id": "wm07",
+   "brand": "Samsung",
+   "model": "WW90T534AAW EcoBubble",
+   "name": "Samsung WW90T534AAW EcoBubble",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9,
+    "width_cm": 60,
+    "depth_cm": 55,
+    "noise_spin_db": 72,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "EcoBubble",
+    "AddWash door",
+    "SmartThings WiFi"
+   ],
+   "offers": [
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 552.54,
+     "shipping": 0,
+     "total": 552.54,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 598.6,
+     "shipping": 0,
+     "total": 598.6,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 614.33,
+     "shipping": 0,
+     "total": 614.33,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 497.72
+    },
+    {
+     "date": "2026-10-30",
+     "price": 500.68
+    },
+    {
+     "date": "2026-10-31",
+     "price": 501.3
+    },
+    {
+     "date": "2026-11-01",
+     "price": 502.43
+    },
+    {
+     "date": "2026-11-02",
+     "price": 503.27
+    },
+    {
+     "date": "2026-11-03",
+     "price": 504.65
+    },
+    {
+     "date": "2026-11-04",
+     "price": 507.43
+    },
+    {
+     "date": "2026-11-05",
+     "price": 510.89
+    },
+    {
+     "date": "2026-11-06",
+     "price": 512.96
+    },
+    {
+     "date": "2026-11-07",
+     "price": 513.99
+    },
+    {
+     "date": "2026-11-08",
+     "price": 517.72
+    },
+    {
+     "date": "2026-11-09",
+     "price": 517.93
+    },
+    {
+     "date": "2026-11-10",
+     "price": 520.56
+    },
+    {
+     "date": "2026-11-11",
+     "price": 524.02
+    },
+    {
+     "date": "2026-11-12",
+     "price": 524.2
+    },
+    {
+     "date": "2026-11-13",
+     "price": 525.6
+    },
+    {
+     "date": "2026-11-14",
+     "price": 526.15
+    },
+    {
+     "date": "2026-11-15",
+     "price": 530.27
+    },
+    {
+     "date": "2026-11-16",
+     "price": 530.96
+    },
+    {
+     "date": "2026-11-17",
+     "price": 532.84
+    },
+    {
+     "date": "2026-11-18",
+     "price": 535.84
+    },
+    {
+     "date": "2026-11-19",
+     "price": 538.25
+    },
+    {
+     "date": "2026-11-20",
+     "price": 538.73
+    },
+    {
+     "date": "2026-11-21",
+     "price": 542.8
+    },
+    {
+     "date": "2026-11-22",
+     "price": 545.8
+    },
+    {
+     "date": "2026-11-23",
+     "price": 546.45
+    },
+    {
+     "date": "2026-11-24",
+     "price": 546.61
+    },
+    {
+     "date": "2026-11-25",
+     "price": 548.23
+    },
+    {
+     "date": "2026-11-26",
+     "price": 550.65
+    },
+    {
+     "date": "2026-11-27",
+     "price": 552.54
+    }
+   ],
+   "rating": 4.7,
+   "review_count": 37,
+   "listing_price": 512.54
+  },
+  {
+   "id": "wm08",
+   "brand": "Samsung",
+   "model": "WW11BB744DGB Bespoke AI",
+   "name": "Samsung WW11BB744DGB Bespoke AI",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 11,
+    "width_cm": 60,
+    "depth_cm": 60,
+    "noise_spin_db": 71,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "AI Wash",
+    "Steam",
+    "SmartThings WiFi"
+   ],
+   "offers": [
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 870.42,
+     "shipping": 29.99,
+     "total": 900.41,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 916.01,
+     "shipping": 19.99,
+     "total": 936.0,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 879.29,
+     "shipping": 19.99,
+     "total": 899.28,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 969.98,
+     "shipping": 0,
+     "total": 969.98,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Amazon",
+     "shop_rating": 4.5,
+     "price": 948.04,
+     "shipping": 0,
+     "total": 948.04,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 762.8
+    },
+    {
+     "date": "2026-10-30",
+     "price": 768.49
+    },
+    {
+     "date": "2026-10-31",
+     "price": 773.42
+    },
+    {
+     "date": "2026-11-01",
+     "price": 778.76
+    },
+    {
+     "date": "2026-11-02",
+     "price": 783.81
+    },
+    {
+     "date": "2026-11-03",
+     "price": 785.49
+    },
+    {
+     "date": "2026-11-04",
+     "price": 790.44
+    },
+    {
+     "date": "2026-11-05",
+     "price": 791.12
+    },
+    {
+     "date": "2026-11-06",
+     "price": 796.64
+    },
+    {
+     "date": "2026-11-07",
+     "price": 802.11
+    },
+    {
+     "date": "2026-11-08",
+     "price": 803.54
+    },
+    {
+     "date": "2026-11-09",
+     "price": 808.79
+    },
+    {
+     "date": "2026-11-10",
+     "price": 811.77
+    },
+    {
+     "date": "2026-11-11",
+     "price": 813.75
+    },
+    {
+     "date": "2026-11-12",
+     "price": 818.93
+    },
+    {
+     "date": "2026-11-13",
+     "price": 820.42
+    },
+    {
+     "date": "2026-11-14",
+     "price": 820.57
+    },
+    {
+     "date": "2026-11-15",
+     "price": 821.84
+    },
+    {
+     "date": "2026-11-16",
+     "price": 824.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 829.7
+    },
+    {
+     "date": "2026-11-18",
+     "price": 836.11
+    },
+    {
+     "date": "2026-11-19",
+     "price": 837.98
+    },
+    {
+     "date": "2026-11-20",
+     "price": 842.28
+    },
+    {
+     "date": "2026-11-21",
+     "price": 844.97
+    },
+    {
+     "date": "2026-11-22",
+     "price": 851.61
+    },
+    {
+     "date": "2026-11-23",
+     "price": 855.26
+    },
+    {
+     "date": "2026-11-24",
+     "price": 861.69
+    },
+    {
+     "date": "2026-11-25",
+     "price": 862.48
+    },
+    {
+     "date": "2026-11-26",
+     "price": 869.18
+    },
+    {
+     "date": "2026-11-27",
+     "price": 870.42
+    }
+   ],
+   "rating": 4.3,
+   "review_count": 314,
+   "listing_price": 899.28
+  },
+  {
+   "id": "wm09",
+   "brand": "LG",
+   "model": "F4WV309S0 Serie 3",
+   "name": "LG F4WV309S0 Serie 3",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9,
+    "width_cm": 60,
+    "depth_cm": 56,
+    "noise_spin_db": 73,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "AI DD",
+    "Steam"
+   ],
+   "offers": [
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 371.69,
+     "shipping": 19.99,
+     "total": 391.68,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Amazon",
+     "shop_rating": 4.5,
+     "price": 392.98,
+     "shipping": 19.99,
+     "total": 412.97,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 403.03,
+     "shipping": 19.99,
+     "total": 423.02,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Cyberport",
+     "shop_rating": 4.5,
+     "price": 402.34,
+     "shipping": 0,
+     "total": 402.34,
+     "delivery": "3-5 working days",
+     "in_stock": false,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Alternate",
+     "shop_rating": 4.6,
+     "price": 402.91,
+     "shipping": 0,
+     "total": 402.91,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 385.42,
+     "shipping": 9.99,
+     "total": 395.41,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 455.86
+    },
+    {
+     "date": "2026-10-30",
+     "price": 455.86
+    },
+    {
+     "date": "2026-10-31",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-01",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-02",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-03",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-04",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-05",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-06",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-07",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-08",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-09",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-10",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-11",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-12",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-13",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-14",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-15",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-16",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-17",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-18",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-19",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-20",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-21",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-22",
+     "price": 455.86
+    },
+    {
+     "date": "2026-11-23",
+     "price": 437.62
+    },
+    {
+     "date": "2026-11-24",
+     "price": 420.12
+    },
+    {
+     "date": "2026-11-25",
+     "price": 403.31
+    },
+    {
+     "date": "2026-11-26",
+     "price": 387.18
+    },
+    {
+     "date": "2026-11-27",
+     "price": 371.69
+    }
+   ],
+   "rating": 4.5,
+   "review_count": 405,
+   "listing_price": 391.68
+  },
+  {
+   "id": "wm10",
+   "brand": "LG",
+   "model": "F4WR510S0W",
+   "name": "LG F4WR510S0W",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 10,
+    "width_cm": 60,
+    "depth_cm": 61,
+    "noise_spin_db": null,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "AI DD",
+    "TurboWash 360",
+    "ThinQ WiFi"
+   ],
+   "offers": [
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 514.99,
+     "shipping": 0,
+     "total": 514.99,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 522.98,
+     "shipping": 0,
+     "total": 522.98,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 557.96,
+     "shipping": 19.99,
+     "total": 577.95,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 554.85,
+     "shipping": 29.99,
+     "total": 584.84,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 100
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 557.7
+    },
+    {
+     "date": "2026-10-30",
+     "price": 561.04
+    },
+    {
+     "date": "2026-10-31",
+     "price": 564.41
+    },
+    {
+     "date": "2026-11-01",
+     "price": 567.8
+    },
+    {
+     "date": "2026-11-02",
+     "price": 571.2
+    },
+    {
+     "date": "2026-11-03",
+     "price": 574.63
+    },
+    {
+     "date": "2026-11-04",
+     "price": 578.08
+    },
+    {
+     "date": "2026-11-05",
+     "price": 581.55
+    },
+    {
+     "date": "2026-11-06",
+     "price": 585.03
+    },
+    {
+     "date": "2026-11-07",
+     "price": 588.54
+    },
+    {
+     "date": "2026-11-08",
+     "price": 592.08
+    },
+    {
+     "date": "2026-11-09",
+     "price": 595.63
+    },
+    {
+     "date": "2026-11-10",
+     "price": 599.2
+    },
+    {
+     "date": "2026-11-11",
+     "price": 602.8
+    },
+    {
+     "date": "2026-11-12",
+     "price": 606.41
+    },
+    {
+     "date": "2026-11-13",
+     "price": 610.05
+    },
+    {
+     "date": "2026-11-14",
+     "price": 613.71
+    },
+    {
+     "date": "2026-11-15",
+     "price": 617.4
+    },
+    {
+     "date": "2026-11-16",
+     "price": 608.13
+    },
+    {
+     "date": "2026-11-17",
+     "price": 599.01
+    },
+    {
+     "date": "2026-11-18",
+     "price": 590.03
+    },
+    {
+     "date": "2026-11-19",
+     "price": 581.18
+    },
+    {
+     "date": "2026-11-20",
+     "price": 572.46
+    },
+    {
+     "date": "2026-11-21",
+     "price": 563.87
+    },
+    {
+     "date": "2026-11-22",
+     "price": 555.41
+    },
+    {
+     "date": "2026-11-23",
+     "price": 547.08
+    },
+    {
+     "date": "2026-11-24",
+     "price": 538.88
+    },
+    {
+     "date": "2026-11-25",
+     "price": 530.79
+    },
+    {
+     "date": "2026-11-26",
+     "price": 522.83
+    },
+    {
+     "date": "2026-11-27",
+     "price": 514.99
+    }
+   ],
+   "rating": 4.7,
+   "review_count": 773,
+   "listing_price": 514.99
+  },
+  {
+   "id": "wm11",
+   "brand": "AEG",
+   "model": "L7FEE48SA ProSteam",
+   "name": "AEG L7FEE48SA ProSteam",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8,
+    "width_cm": 60,
+    "depth_cm": 58,
+    "noise_spin_db": 75,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "ProSteam",
+    "OkoMix"
+   ],
+   "offers": [
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 586.5,
+     "shipping": 0,
+     "total": 586.5,
+     "delivery": "approx. 1 week",
+     "in_stock": false,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Alternate",
+     "shop_rating": 4.6,
+     "price": 607.49,
+     "shipping": 0,
+     "total": 607.49,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 601.29,
+     "shipping": 0,
+     "total": 601.29,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 596.51,
+     "shipping": 9.99,
+     "total": 606.5,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 635.14
+    },
+    {
+     "date": "2026-10-30",
+     "price": 638.95
+    },
+    {
+     "date": "2026-10-31",
+     "price": 642.78
+    },
+    {
+     "date": "2026-11-01",
+     "price": 646.64
+    },
+    {
+     "date": "2026-11-02",
+     "price": 650.52
+    },
+    {
+     "date": "2026-11-03",
+     "price": 654.42
+    },
+    {
+     "date": "2026-11-04",
+     "price": 658.35
+    },
+    {
+     "date": "2026-11-05",
+     "price": 662.3
+    },
+    {
+     "date": "2026-11-06",
+     "price": 666.27
+    },
+    {
+     "date": "2026-11-07",
+     "price": 670.27
+    },
+    {
+     "date": "2026-11-08",
+     "price": 674.29
+    },
+    {
+     "date": "2026-11-09",
+     "price": 678.34
+    },
+    {
+     "date": "2026-11-10",
+     "price": 682.41
+    },
+    {
+     "date": "2026-11-11",
+     "price": 686.5
+    },
+    {
+     "date": "2026-11-12",
+     "price": 690.62
+    },
+    {
+     "date": "2026-11-13",
+     "price": 694.77
+    },
+    {
+     "date": "2026-11-14",
+     "price": 698.93
+    },
+    {
+     "date": "2026-11-15",
+     "price": 703.13
+    },
+    {
+     "date": "2026-11-16",
+     "price": 692.58
+    },
+    {
+     "date": "2026-11-17",
+     "price": 682.19
+    },
+    {
+     "date": "2026-11-18",
+     "price": 671.96
+    },
+    {
+     "date": "2026-11-19",
+     "price": 661.88
+    },
+    {
+     "date": "2026-11-20",
+     "price": 651.95
+    },
+    {
+     "date": "2026-11-21",
+     "price": 642.17
+    },
+    {
+     "date": "2026-11-22",
+     "price": 632.54
+    },
+    {
+     "date": "2026-11-23",
+     "price": 623.05
+    },
+    {
+     "date": "2026-11-24",
+     "price": 613.71
+    },
+    {
+     "date": "2026-11-25",
+     "price": 604.5
+    },
+    {
+     "date": "2026-11-26",
+     "price": 595.43
+    },
+    {
+     "date": "2026-11-27",
+     "price": 586.5
+    }
+   ],
+   "rating": 4.0,
+   "review_count": 864,
+   "listing_price": 601.29
+  },
+  {
+   "id": "wm12",
+   "brand": "AEG",
+   "model": "L6FBA51480",
+   "name": "AEG L6FBA51480",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8,
+    "width_cm": 60,
+    "depth_cm": 58,
+    "noise_spin_db": 77,
+    "energy_class": "B",
+    "max_rpm": 1400
+   },
+   "features": [
+    "ProSense"
+   ],
+   "offers": [
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 417.15,
+     "shipping": 0,
+     "total": 417.15,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Alternate",
+     "shop_rating": 4.6,
+     "price": 446.02,
+     "shipping": 29.99,
+     "total": 476.01,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 441.32,
+     "shipping": 0,
+     "total": 441.32,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 100
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 451.74
+    },
+    {
+     "date": "2026-10-30",
+     "price": 454.46
+    },
+    {
+     "date": "2026-10-31",
+     "price": 457.18
+    },
+    {
+     "date": "2026-11-01",
+     "price": 459.92
+    },
+    {
+     "date": "2026-11-02",
+     "price": 462.68
+    },
+    {
+     "date": "2026-11-03",
+     "price": 465.46
+    },
+    {
+     "date": "2026-11-04",
+     "price": 468.25
+    },
+    {
+     "date": "2026-11-05",
+     "price": 471.06
+    },
+    {
+     "date": "2026-11-06",
+     "price": 473.89
+    },
+    {
+     "date": "2026-11-07",
+     "price": 476.73
+    },
+    {
+     "date": "2026-11-08",
+     "price": 479.59
+    },
+    {
+     "date": "2026-11-09",
+     "price": 482.47
+    },
+    {
+     "date": "2026-11-10",
+     "price": 485.37
+    },
+    {
+     "date": "2026-11-11",
+     "price": 488.28
+    },
+    {
+     "date": "2026-11-12",
+     "price": 491.21
+    },
+    {
+     "date": "2026-11-13",
+     "price": 494.15
+    },
+    {
+     "date": "2026-11-14",
+     "price": 497.12
+    },
+    {
+     "date": "2026-11-15",
+     "price": 500.1
+    },
+    {
+     "date": "2026-11-16",
+     "price": 492.6
+    },
+    {
+     "date": "2026-11-17",
+     "price": 485.21
+    },
+    {
+     "date": "2026-11-18",
+     "price": 477.93
+    },
+    {
+     "date": "2026-11-19",
+     "price": 470.76
+    },
+    {
+     "date": "2026-11-20",
+     "price": 463.7
+    },
+    {
+     "date": "2026-11-21",
+     "price": 456.75
+    },
+    {
+     "date": "2026-11-22",
+     "price": 449.9
+    },
+    {
+     "date": "2026-11-23",
+     "price": 443.15
+    },
+    {
+     "date": "2026-11-24",
+     "price": 436.5
+    },
+    {
+     "date": "2026-11-25",
+     "price": 429.95
+    },
+    {
+     "date": "2026-11-26",
+     "price": 423.5
+    },
+    {
+     "date": "2026-11-27",
+     "price": 417.15
+    }
+   ],
+   "rating": 4.6,
+   "review_count": 872,
+   "listing_price": 417.15
+  },
+  {
+   "id": "wm13",
+   "brand": "Beko",
+   "model": "WML 71433 NP1",
+   "name": "Beko WML 71433 NP1",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 7,
+    "width_cm": 60,
+    "depth_cm": 50,
+    "noise_spin_db": 79,
+    "energy_class": "D",
+    "max_rpm": 1400
+   },
+   "features": [
+    "Quick 14'"
+   ],
+   "offers": [
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 298.09,
+     "shipping": 29.99,
+     "total": 328.08,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 307.03,
+     "shipping": 0,
+     "total": 307.03,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Alternate",
+     "shop_rating": 4.6,
+     "price": 311.79,
+     "shipping": 9.99,
+     "total": 321.78,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 322.82
+    },
+    {
+     "date": "2026-10-30",
+     "price": 324.75
+    },
+    {
+     "date": "2026-10-31",
+     "price": 326.7
+    },
+    {
+     "date": "2026-11-01",
+     "price": 328.66
+    },
+    {
+     "date": "2026-11-02",
+     "price": 330.63
+    },
+    {
+     "date": "2026-11-03",
+     "price": 332.62
+    },
+    {
+     "date": "2026-11-04",
+     "price": 334.61
+    },
+    {
+     "date": "2026-11-05",
+     "price": 336.62
+    },
+    {
+     "date": "2026-11-06",
+     "price": 338.64
+    },
+    {
+     "date": "2026-11-07",
+     "price": 340.67
+    },
+    {
+     "date": "2026-11-08",
+     "price": 342.72
+    },
+    {
+     "date": "2026-11-09",
+     "price": 344.77
+    },
+    {
+     "date": "2026-11-10",
+     "price": 346.84
+    },
+    {
+     "date": "2026-11-11",
+     "price": 348.92
+    },
+    {
+     "date": "2026-11-12",
+     "price": 351.01
+    },
+    {
+     "date": "2026-11-13",
+     "price": 353.12
+    },
+    {
+     "date": "2026-11-14",
+     "price": 355.24
+    },
+    {
+     "date": "2026-11-15",
+     "price": 357.37
+    },
+    {
+     "date": "2026-11-16",
+     "price": 352.01
+    },
+    {
+     "date": "2026-11-17",
+     "price": 346.73
+    },
+    {
+     "date": "2026-11-18",
+     "price": 341.53
+    },
+    {
+     "date": "2026-11-19",
+     "price": 336.41
+    },
+    {
+     "date": "2026-11-20",
+     "price": 331.36
+    },
+    {
+     "date": "2026-11-21",
+     "price": 326.39
+    },
+    {
+     "date": "2026-11-22",
+     "price": 321.49
+    },
+    {
+     "date": "2026-11-23",
+     "price": 316.67
+    },
+    {
+     "date": "2026-11-24",
+     "price": 311.92
+    },
+    {
+     "date": "2026-11-25",
+     "price": 307.24
+    },
+    {
+     "date": "2026-11-26",
+     "price": 302.63
+    },
+    {
+     "date": "2026-11-27",
+     "price": 298.09
+    }
+   ],
+   "rating": 4.1,
+   "review_count": 95,
+   "listing_price": 307.03
+  },
+  {
+   "id": "wm14",
+   "brand": "Beko",
+   "model": "B5WFT89418W SteamCure",
+   "name": "Beko B5WFT89418W SteamCure",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9,
+    "width_cm": 60,
+    "depth_cm": 55,
+    "noise_spin_db": 76,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "SteamCure",
+    "AquaTech"
+   ],
+   "offers": [
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 371.52,
+     "shipping": 0,
+     "total": 371.52,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 383.38,
+     "shipping": 0,
+     "total": 383.38,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Cyberport",
+     "shop_rating": 4.5,
+     "price": 402.59,
+     "shipping": 19.99,
+     "total": 422.58,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 402.33
+    },
+    {
+     "date": "2026-10-30",
+     "price": 404.74
+    },
+    {
+     "date": "2026-10-31",
+     "price": 407.17
+    },
+    {
+     "date": "2026-11-01",
+     "price": 409.61
+    },
+    {
+     "date": "2026-11-02",
+     "price": 412.07
+    },
+    {
+     "date": "2026-11-03",
+     "price": 414.54
+    },
+    {
+     "date": "2026-11-04",
+     "price": 417.03
+    },
+    {
+     "date": "2026-11-05",
+     "price": 419.53
+    },
+    {
+     "date": "2026-11-06",
+     "price": 422.05
+    },
+    {
+     "date": "2026-11-07",
+     "price": 424.58
+    },
+    {
+     "date": "2026-11-08",
+     "price": 427.13
+    },
+    {
+     "date": "2026-11-09",
+     "price": 429.69
+    },
+    {
+     "date": "2026-11-10",
+     "price": 432.27
+    },
+    {
+     "date": "2026-11-11",
+     "price": 434.86
+    },
+    {
+     "date": "2026-11-12",
+     "price": 437.47
+    },
+    {
+     "date": "2026-11-13",
+     "price": 440.1
+    },
+    {
+     "date": "2026-11-14",
+     "price": 442.74
+    },
+    {
+     "date": "2026-11-15",
+     "price": 445.4
+    },
+    {
+     "date": "2026-11-16",
+     "price": 438.71
+    },
+    {
+     "date": "2026-11-17",
+     "price": 432.13
+    },
+    {
+     "date": "2026-11-18",
+     "price": 425.65
+    },
+    {
+     "date": "2026-11-19",
+     "price": 419.27
+    },
+    {
+     "date": "2026-11-20",
+     "price": 412.98
+    },
+    {
+     "date": "2026-11-21",
+     "price": 406.78
+    },
+    {
+     "date": "2026-11-22",
+     "price": 400.68
+    },
+    {
+     "date": "2026-11-23",
+     "price": 394.67
+    },
+    {
+     "date": "2026-11-24",
+     "price": 388.75
+    },
+    {
+     "date": "2026-11-25",
+     "price": 382.92
+    },
+    {
+     "date": "2026-11-26",
+     "price": 377.18
+    },
+    {
+     "date": "2026-11-27",
+     "price": 371.52
+    }
+   ],
+   "rating": 4.6,
+   "review_count": 183,
+   "listing_price": 371.52
+  },
+  {
+   "id": "wm15",
+   "brand": "Gorenje",
+   "model": "WNEI84APS",
+   "name": "Gorenje WNEI84APS",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8,
+    "width_cm": 60,
+    "depth_cm": 55,
+    "noise_spin_db": 75,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "SterilTub",
+    "WaveActive"
+   ],
+   "offers": [
+    {
+     "shop": "Amazon",
+     "shop_rating": 4.5,
+     "price": 331.54,
+     "shipping": 19.99,
+     "total": 351.53,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 349.32,
+     "shipping": 29.99,
+     "total": 379.31,
+     "delivery": "2-4 working days",
+     "in_stock": false,
+     "free_return_days": 30
+    },
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 338.57,
+     "shipping": 0,
+     "total": 338.57,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 406.62
+    },
+    {
+     "date": "2026-10-30",
+     "price": 406.62
+    },
+    {
+     "date": "2026-10-31",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-01",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-02",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-03",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-04",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-05",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-06",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-07",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-08",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-09",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-10",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-11",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-12",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-13",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-14",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-15",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-16",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-17",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-18",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-19",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-20",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-21",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-22",
+     "price": 406.62
+    },
+    {
+     "date": "2026-11-23",
+     "price": 390.35
+    },
+    {
+     "date": "2026-11-24",
+     "price": 374.74
+    },
+    {
+     "date": "2026-11-25",
+     "price": 359.75
+    },
+    {
+     "date": "2026-11-26",
+     "price": 345.36
+    },
+    {
+     "date": "2026-11-27",
+     "price": 331.54
+    }
+   ],
+   "rating": 4.2,
+   "review_count": 450,
+   "listing_price": 338.57
+  },
+  {
+   "id": "wm16",
+   "brand": "Candy",
+   "model": "CS 1482DE-S Smart",
+   "name": "Candy CS 1482DE-S Smart",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8,
+    "width_cm": 60,
+    "depth_cm": 53,
+    "noise_spin_db": 78,
+    "energy_class": "D",
+    "max_rpm": 1400
+   },
+   "features": [
+    "Smart Touch"
+   ],
+   "offers": [
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 281.77,
+     "shipping": 19.99,
+     "total": 301.76,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 287.24,
+     "shipping": 29.99,
+     "total": 317.23,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Amazon",
+     "shop_rating": 4.5,
+     "price": 305.99,
+     "shipping": 29.99,
+     "total": 335.98,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Cyberport",
+     "shop_rating": 4.5,
+     "price": 287.47,
+     "shipping": 0,
+     "total": 287.47,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 305.17,
+     "shipping": 0,
+     "total": 305.17,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 281.56
+    },
+    {
+     "date": "2026-10-30",
+     "price": 280.73
+    },
+    {
+     "date": "2026-10-31",
+     "price": 280.6
+    },
+    {
+     "date": "2026-11-01",
+     "price": 280.58
+    },
+    {
+     "date": "2026-11-02",
+     "price": 280.47
+    },
+    {
+     "date": "2026-11-03",
+     "price": 280.24
+    },
+    {
+     "date": "2026-11-04",
+     "price": 280.9
+    },
+    {
+     "date": "2026-11-05",
+     "price": 280.83
+    },
+    {
+     "date": "2026-11-06",
+     "price": 280.25
+    },
+    {
+     "date": "2026-11-07",
+     "price": 279.7
+    },
+    {
+     "date": "2026-11-08",
+     "price": 279.74
+    },
+    {
+     "date": "2026-11-09",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-10",
+     "price": 280.18
+    },
+    {
+     "date": "2026-11-11",
+     "price": 280.89
+    },
+    {
+     "date": "2026-11-12",
+     "price": 281.35
+    },
+    {
+     "date": "2026-11-13",
+     "price": 281.29
+    },
+    {
+     "date": "2026-11-14",
+     "price": 281.84
+    },
+    {
+     "date": "2026-11-15",
+     "price": 282.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 281.7
+    },
+    {
+     "date": "2026-11-17",
+     "price": 281.27
+    },
+    {
+     "date": "2026-11-18",
+     "price": 282.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 281.63
+    },
+    {
+     "date": "2026-11-20",
+     "price": 281.55
+    },
+    {
+     "date": "2026-11-21",
+     "price": 281.97
+    },
+    {
+     "date": "2026-11-22",
+     "price": 282.09
+    },
+    {
+     "date": "2026-11-23",
+     "price": 282.37
+    },
+    {
+     "date": "2026-11-24",
+     "price": 282.09
+    },
+    {
+     "date": "2026-11-25",
+     "price": 282.08
+    },
+    {
+     "date": "2026-11-26",
+     "price": 281.79
+    },
+    {
+     "date": "2026-11-27",
+     "price": 281.77
+    }
+   ],
+   "rating": 4.3,
+   "review_count": 775,
+   "listing_price": 287.47
+  },
+  {
+   "id": "wm17",
+   "brand": "Haier",
+   "model": "HW80-B14939 I-Pro 3",
+   "name": "Haier HW80-B14939 I-Pro 3",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8,
+    "width_cm": 60,
+    "depth_cm": 46,
+    "noise_spin_db": 71,
+    "energy_class": "A",
+    "max_rpm": 1400
+   },
+   "features": [
+    "Direct Motion",
+    "Steam"
+   ],
+   "offers": [
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 363.68,
+     "shipping": 0,
+     "total": 363.68,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Cyberport",
+     "shop_rating": 4.5,
+     "price": 374.98,
+     "shipping": 29.99,
+     "total": 404.97,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Amazon",
+     "shop_rating": 4.5,
+     "price": 406.54,
+     "shipping": 0,
+     "total": 406.54,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 379.41,
+     "shipping": 29.99,
+     "total": 409.4,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 389.45,
+     "shipping": 29.99,
+     "total": 419.44,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 371.42,
+     "shipping": 0,
+     "total": 371.42,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 446.03
+    },
+    {
+     "date": "2026-10-30",
+     "price": 446.03
+    },
+    {
+     "date": "2026-10-31",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-01",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-02",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-03",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-04",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-05",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-06",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-07",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-08",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-09",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-10",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-11",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-12",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-13",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-14",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-15",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-16",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-17",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-18",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-19",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-20",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-21",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-22",
+     "price": 446.03
+    },
+    {
+     "date": "2026-11-23",
+     "price": 428.19
+    },
+    {
+     "date": "2026-11-24",
+     "price": 411.06
+    },
+    {
+     "date": "2026-11-25",
+     "price": 394.62
+    },
+    {
+     "date": "2026-11-26",
+     "price": 378.83
+    },
+    {
+     "date": "2026-11-27",
+     "price": 363.68
+    }
+   ],
+   "rating": 4.2,
+   "review_count": 64,
+   "listing_price": 363.68
+  },
+  {
+   "id": "wm18",
+   "brand": "Hisense",
+   "model": "WFQA8014EVJM",
+   "name": "Hisense WFQA8014EVJM",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8,
+    "width_cm": 60,
+    "depth_cm": 49,
+    "noise_spin_db": 76,
+    "energy_class": "B",
+    "max_rpm": 1400
+   },
+   "features": [
+    "Steam Mode"
+   ],
+   "offers": [
+    {
+     "shop": "Amazon",
+     "shop_rating": 4.5,
+     "price": 365.86,
+     "shipping": 9.99,
+     "total": 375.85,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 381.11,
+     "shipping": 0,
+     "total": 381.11,
+     "delivery": "approx. 1 week",
+     "in_stock": false,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 406.7,
+     "shipping": 29.99,
+     "total": 436.69,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 366.1
+    },
+    {
+     "date": "2026-10-30",
+     "price": 366.81
+    },
+    {
+     "date": "2026-10-31",
+     "price": 366.59
+    },
+    {
+     "date": "2026-11-01",
+     "price": 365.66
+    },
+    {
+     "date": "2026-11-02",
+     "price": 365.94
+    },
+    {
+     "date": "2026-11-03",
+     "price": 364.96
+    },
+    {
+     "date": "2026-11-04",
+     "price": 364.19
+    },
+    {
+     "date": "2026-11-05",
+     "price": 364.33
+    },
+    {
+     "date": "2026-11-06",
+     "price": 363.9
+    },
+    {
+     "date": "2026-11-07",
+     "price": 364.98
+    },
+    {
+     "date": "2026-11-08",
+     "price": 364.14
+    },
+    {
+     "date": "2026-11-09",
+     "price": 364.72
+    },
+    {
+     "date": "2026-11-10",
+     "price": 364.95
+    },
+    {
+     "date": "2026-11-11",
+     "price": 365.59
+    },
+    {
+     "date": "2026-11-12",
+     "price": 364.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 365.04
+    },
+    {
+     "date": "2026-11-14",
+     "price": 364.93
+    },
+    {
+     "date": "2026-11-15",
+     "price": 364.8
+    },
+    {
+     "date": "2026-11-16",
+     "price": 365.59
+    },
+    {
+     "date": "2026-11-17",
+     "price": 366.67
+    },
+    {
+     "date": "2026-11-18",
+     "price": 366.24
+    },
+    {
+     "date": "2026-11-19",
+     "price": 366.51
+    },
+    {
+     "date": "2026-11-20",
+     "price": 366.75
+    },
+    {
+     "date": "2026-11-21",
+     "price": 367.27
+    },
+    {
+     "date": "2026-11-22",
+     "price": 368.26
+    },
+    {
+     "date": "2026-11-23",
+     "price": 367.62
+    },
+    {
+     "date": "2026-11-24",
+     "price": 366.98
+    },
+    {
+     "date": "2026-11-25",
+     "price": 367.33
+    },
+    {
+     "date": "2026-11-26",
+     "price": 366.58
+    },
+    {
+     "date": "2026-11-27",
+     "price": 365.86
+    }
+   ],
+   "rating": 4.5,
+   "review_count": 284,
+   "listing_price": 375.85
+  },
+  {
+   "id": "wm19",
+   "brand": "Bosch",
+   "model": "WLR24M90 Serie 6 Slim",
+   "name": "Bosch WLR24M90 Serie 6 Slim",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8,
+    "width_cm": 60,
+    "depth_cm": 45,
+    "noise_spin_db": 70,
+    "energy_class": "A",
+    "max_rpm": 1200
+   },
+   "features": [
+    "Slim depth 45 cm",
+    "EcoSilence Drive"
+   ],
+   "offers": [
+    {
+     "shop": "Alternate",
+     "shop_rating": 4.6,
+     "price": 635.6,
+     "shipping": 0,
+     "total": 635.6,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 670.74,
+     "shipping": 9.99,
+     "total": 680.73,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 698.84,
+     "shipping": 19.99,
+     "total": 718.83,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Amazon",
+     "shop_rating": 4.5,
+     "price": 659.6,
+     "shipping": 0,
+     "total": 659.6,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 687.94,
+     "shipping": 19.99,
+     "total": 707.93,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 678.2,
+     "shipping": 19.99,
+     "total": 698.19,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 14
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 564.54
+    },
+    {
+     "date": "2026-10-30",
+     "price": 565.93
+    },
+    {
+     "date": "2026-10-31",
+     "price": 569.32
+    },
+    {
+     "date": "2026-11-01",
+     "price": 571.91
+    },
+    {
+     "date": "2026-11-02",
+     "price": 573.23
+    },
+    {
+     "date": "2026-11-03",
+     "price": 573.8
+    },
+    {
+     "date": "2026-11-04",
+     "price": 576.96
+    },
+    {
+     "date": "2026-11-05",
+     "price": 580.19
+    },
+    {
+     "date": "2026-11-06",
+     "price": 584.57
+    },
+    {
+     "date": "2026-11-07",
+     "price": 586.91
+    },
+    {
+     "date": "2026-11-08",
+     "price": 589.23
+    },
+    {
+     "date": "2026-11-09",
+     "price": 589.61
+    },
+    {
+     "date": "2026-11-10",
+     "price": 589.79
+    },
+    {
+     "date": "2026-11-11",
+     "price": 591.83
+    },
+    {
+     "date": "2026-11-12",
+     "price": 593.36
+    },
+    {
+     "date": "2026-11-13",
+     "price": 594.55
+    },
+    {
+     "date": "2026-11-14",
+     "price": 594.98
+    },
+    {
+     "date": "2026-11-15",
+     "price": 599.56
+    },
+    {
+     "date": "2026-11-16",
+     "price": 603.57
+    },
+    {
+     "date": "2026-11-17",
+     "price": 606.35
+    },
+    {
+     "date": "2026-11-18",
+     "price": 610.96
+    },
+    {
+     "date": "2026-11-19",
+     "price": 615.85
+    },
+    {
+     "date": "2026-11-20",
+     "price": 619.16
+    },
+    {
+     "date": "2026-11-21",
+     "price": 620.49
+    },
+    {
+     "date": "2026-11-22",
+     "price": 620.69
+    },
+    {
+     "date": "2026-11-23",
+     "price": 624.45
+    },
+    {
+     "date": "2026-11-24",
+     "price": 626.8
+    },
+    {
+     "date": "2026-11-25",
+     "price": 630.06
+    },
+    {
+     "date": "2026-11-26",
+     "price": 634.68
+    },
+    {
+     "date": "2026-11-27",
+     "price": 635.6
+    }
+   ],
+   "rating": 4.1,
+   "review_count": 574,
+   "listing_price": 635.6
+  },
+  {
+   "id": "wm20",
+   "brand": "Samsung",
+   "model": "WW70T4543TE Slim",
+   "name": "Samsung WW70T4543TE Slim",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 7,
+    "width_cm": 60,
+    "depth_cm": 45,
+    "noise_spin_db": 74,
+    "energy_class": "B",
+    "max_rpm": 1400
+   },
+   "features": [
+    "Slim depth 45 cm",
+    "Steam"
+   ],
+   "offers": [
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 533.19,
+     "shipping": 19.99,
+     "total": 553.18,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 570.11,
+     "shipping": 0,
+     "total": 570.11,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 565.23,
+     "shipping": 0,
+     "total": 565.23,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 572.06,
+     "shipping": 0,
+     "total": 572.06,
+     "delivery": "approx. 1 week",
+     "in_stock": false,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Amazon",
+     "shop_rating": 4.5,
+     "price": 579.88,
+     "shipping": 9.99,
+     "total": 589.87,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Alternate",
+     "shop_rating": 4.6,
+     "price": 567.57,
+     "shipping": 0,
+     "total": 567.57,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 467.28
+    },
+    {
+     "date": "2026-10-30",
+     "price": 469.89
+    },
+    {
+     "date": "2026-10-31",
+     "price": 470.34
+    },
+    {
+     "date": "2026-11-01",
+     "price": 474.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 476.31
+    },
+    {
+     "date": "2026-11-03",
+     "price": 477.22
+    },
+    {
+     "date": "2026-11-04",
+     "price": 477.83
+    },
+    {
+     "date": "2026-11-05",
+     "price": 479.93
+    },
+    {
+     "date": "2026-11-06",
+     "price": 482.06
+    },
+    {
+     "date": "2026-11-07",
+     "price": 482.41
+    },
+    {
+     "date": "2026-11-08",
+     "price": 486.24
+    },
+    {
+     "date": "2026-11-09",
+     "price": 489.8
+    },
+    {
+     "date": "2026-11-10",
+     "price": 491.6
+    },
+    {
+     "date": "2026-11-11",
+     "price": 492.07
+    },
+    {
+     "date": "2026-11-12",
+     "price": 495.34
+    },
+    {
+     "date": "2026-11-13",
+     "price": 497.32
+    },
+    {
+     "date": "2026-11-14",
+     "price": 500.17
+    },
+    {
+     "date": "2026-11-15",
+     "price": 502.2
+    },
+    {
+     "date": "2026-11-16",
+     "price": 503.3
+    },
+    {
+     "date": "2026-11-17",
+     "price": 506.66
+    },
+    {
+     "date": "2026-11-18",
+     "price": 510.64
+    },
+    {
+     "date": "2026-11-19",
+     "price": 511.63
+    },
+    {
+     "date": "2026-11-20",
+     "price": 513.89
+    },
+    {
+     "date": "2026-11-21",
+     "price": 515.46
+    },
+    {
+     "date": "2026-11-22",
+     "price": 519.27
+    },
+    {
+     "date": "2026-11-23",
+     "price": 521.38
+    },
+    {
+     "date": "2026-11-24",
+     "price": 525.05
+    },
+    {
+     "date": "2026-11-25",
+     "price": 528.67
+    },
+    {
+     "date": "2026-11-26",
+     "price": 529.84
+    },
+    {
+     "date": "2026-11-27",
+     "price": 533.19
+    }
+   ],
+   "rating": 4.7,
+   "review_count": 877,
+   "listing_price": 553.18
+  },
+  {
+   "id": "wm21",
+   "brand": "Candy",
+   "model": "CST 06LET/1-S",
+   "name": "Candy CST 06LET/1-S",
+   "type": "top",
+   "specs": {
+    "capacity_kg": 6,
+    "width_cm": 40,
+    "depth_cm": 60,
+    "noise_spin_db": 78,
+    "energy_class": "D",
+    "max_rpm": 1000
+   },
+   "features": [
+    "Top loader 40 cm wide"
+   ],
+   "offers": [
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 328.09,
+     "shipping": 9.99,
+     "total": 338.08,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Amazon",
+     "shop_rating": 4.5,
+     "price": 354.82,
+     "shipping": 0,
+     "total": 354.82,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 362.86,
+     "shipping": 0,
+     "total": 362.86,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 367.37,
+     "shipping": 29.99,
+     "total": 397.36,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 358.81,
+     "shipping": 29.99,
+     "total": 388.8,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Cyberport",
+     "shop_rating": 4.5,
+     "price": 363.98,
+     "shipping": 0,
+     "total": 363.98,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 355.29
+    },
+    {
+     "date": "2026-10-30",
+     "price": 357.43
+    },
+    {
+     "date": "2026-10-31",
+     "price": 359.57
+    },
+    {
+     "date": "2026-11-01",
+     "price": 361.73
+    },
+    {
+     "date": "2026-11-02",
+     "price": 363.9
+    },
+    {
+     "date": "2026-11-03",
+     "price": 366.08
+    },
+    {
+     "date": "2026-11-04",
+     "price": 368.28
+    },
+    {
+     "date": "2026-11-05",
+     "price": 370.49
+    },
+    {
+     "date": "2026-11-06",
+     "price": 372.71
+    },
+    {
+     "date": "2026-11-07",
+     "price": 374.95
+    },
+    {
+     "date": "2026-11-08",
+     "price": 377.2
+    },
+    {
+     "date": "2026-11-09",
+     "price": 379.46
+    },
+    {
+     "date": "2026-11-10",
+     "price": 381.74
+    },
+    {
+     "date": "2026-11-11",
+     "price": 384.03
+    },
+    {
+     "date": "2026-11-12",
+     "price": 386.33
+    },
+    {
+     "date": "2026-11-13",
+     "price": 388.65
+    },
+    {
+     "date": "2026-11-14",
+     "price": 390.98
+    },
+    {
+     "date": "2026-11-15",
+     "price": 393.33
+    },
+    {
+     "date": "2026-11-16",
+     "price": 387.43
+    },
+    {
+     "date": "2026-11-17",
+     "price": 381.62
+    },
+    {
+     "date": "2026-11-18",
+     "price": 375.89
+    },
+    {
+     "date": "2026-11-19",
+     "price": 370.25
+    },
+    {
+     "date": "2026-11-20",
+     "price": 364.7
+    },
+    {
+     "date": "2026-11-21",
+     "price": 359.23
+    },
+    {
+     "date": "2026-11-22",
+     "price": 353.84
+    },
+    {
+     "date": "2026-11-23",
+     "price": 348.53
+    },
+    {
+     "date": "2026-11-24",
+     "price": 343.31
+    },
+    {
+     "date": "2026-11-25",
+     "price": 338.16
+    },
+    {
+     "date": "2026-11-26",
+     "price": 333.08
+    },
+    {
+     "date": "2026-11-27",
+     "price": 328.09
+    }
+   ],
+   "rating": 4.2,
+   "review_count": 453,
+   "listing_price": 338.08
+  },
+  {
+   "id": "wm22",
+   "brand": "AEG",
+   "model": "LTR7E273E Top",
+   "name": "AEG LTR7E273E Top",
+   "type": "top",
+   "specs": {
+    "capacity_kg": 7,
+    "width_cm": 40,
+    "depth_cm": 60,
+    "noise_spin_db": null,
+    "energy_class": "B",
+    "max_rpm": 1200
+   },
+   "features": [
+    "Top loader 40 cm wide",
+    "ProSense"
+   ],
+   "offers": [
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 757.87,
+     "shipping": 0,
+     "total": 757.87,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 841.36,
+     "shipping": 29.99,
+     "total": 871.35,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 830.12,
+     "shipping": 0,
+     "total": 830.12,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 817.21,
+     "shipping": 29.99,
+     "total": 847.2,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 791.2,
+     "shipping": 9.99,
+     "total": 801.19,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 670.22
+    },
+    {
+     "date": "2026-10-30",
+     "price": 673.88
+    },
+    {
+     "date": "2026-10-31",
+     "price": 674.85
+    },
+    {
+     "date": "2026-11-01",
+     "price": 675.79
+    },
+    {
+     "date": "2026-11-02",
+     "price": 679.09
+    },
+    {
+     "date": "2026-11-03",
+     "price": 681.17
+    },
+    {
+     "date": "2026-11-04",
+     "price": 684.89
+    },
+    {
+     "date": "2026-11-05",
+     "price": 687.61
+    },
+    {
+     "date": "2026-11-06",
+     "price": 690.82
+    },
+    {
+     "date": "2026-11-07",
+     "price": 692.11
+    },
+    {
+     "date": "2026-11-08",
+     "price": 695.64
+    },
+    {
+     "date": "2026-11-09",
+     "price": 698.2
+    },
+    {
+     "date": "2026-11-10",
+     "price": 701.92
+    },
+    {
+     "date": "2026-11-11",
+     "price": 706.97
+    },
+    {
+     "date": "2026-11-12",
+     "price": 709.6
+    },
+    {
+     "date": "2026-11-13",
+     "price": 711.23
+    },
+    {
+     "date": "2026-11-14",
+     "price": 714.34
+    },
+    {
+     "date": "2026-11-15",
+     "price": 714.76
+    },
+    {
+     "date": "2026-11-16",
+     "price": 720.17
+    },
+    {
+     "date": "2026-11-17",
+     "price": 725.86
+    },
+    {
+     "date": "2026-11-18",
+     "price": 727.6
+    },
+    {
+     "date": "2026-11-19",
+     "price": 733.2
+    },
+    {
+     "date": "2026-11-20",
+     "price": 737.24
+    },
+    {
+     "date": "2026-11-21",
+     "price": 739.94
+    },
+    {
+     "date": "2026-11-22",
+     "price": 741.73
+    },
+    {
+     "date": "2026-11-23",
+     "price": 747.66
+    },
+    {
+     "date": "2026-11-24",
+     "price": 752.76
+    },
+    {
+     "date": "2026-11-25",
+     "price": 753.4
+    },
+    {
+     "date": "2026-11-26",
+     "price": 755.7
+    },
+    {
+     "date": "2026-11-27",
+     "price": 757.87
+    }
+   ],
+   "rating": 4.0,
+   "review_count": 314,
+   "listing_price": 757.87
+  },
+  {
+   "id": "wm23",
+   "brand": "Bosch",
+   "model": "WNA14400 Serie 6 Washer-Dryer",
+   "name": "Bosch WNA14400 Serie 6 Washer-Dryer",
+   "type": "washer_dryer",
+   "specs": {
+    "capacity_kg": 9,
+    "width_cm": 60,
+    "depth_cm": 59,
+    "noise_spin_db": 71,
+    "energy_class": "E",
+    "max_rpm": 1400
+   },
+   "features": [
+    "Wash & dry 9/5 kg",
+    "AutoDry"
+   ],
+   "offers": [
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 998.35,
+     "shipping": 19.99,
+     "total": 1018.34,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 1079.46,
+     "shipping": 29.99,
+     "total": 1109.45,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Alternate",
+     "shop_rating": 4.6,
+     "price": 1079.63,
+     "shipping": 0,
+     "total": 1079.63,
+     "delivery": "2-4 working days",
+     "in_stock": false,
+     "free_return_days": 14
+    },
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 1041.76,
+     "shipping": 9.99,
+     "total": 1051.75,
+     "delivery": "1-2 working days",
+     "in_stock": false,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 1051.01,
+     "shipping": 0,
+     "total": 1051.01,
+     "delivery": "approx. 1 week",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 977.73
+    },
+    {
+     "date": "2026-10-30",
+     "price": 975.57
+    },
+    {
+     "date": "2026-10-31",
+     "price": 975.8
+    },
+    {
+     "date": "2026-11-01",
+     "price": 978.56
+    },
+    {
+     "date": "2026-11-02",
+     "price": 978.75
+    },
+    {
+     "date": "2026-11-03",
+     "price": 981.17
+    },
+    {
+     "date": "2026-11-04",
+     "price": 983.12
+    },
+    {
+     "date": "2026-11-05",
+     "price": 981.69
+    },
+    {
+     "date": "2026-11-06",
+     "price": 983.6
+    },
+    {
+     "date": "2026-11-07",
+     "price": 983.49
+    },
+    {
+     "date": "2026-11-08",
+     "price": 985.3
+    },
+    {
+     "date": "2026-11-09",
+     "price": 986.76
+    },
+    {
+     "date": "2026-11-10",
+     "price": 985.8
+    },
+    {
+     "date": "2026-11-11",
+     "price": 983.53
+    },
+    {
+     "date": "2026-11-12",
+     "price": 986.26
+    },
+    {
+     "date": "2026-11-13",
+     "price": 984.13
+    },
+    {
+     "date": "2026-11-14",
+     "price": 986.89
+    },
+    {
+     "date": "2026-11-15",
+     "price": 989.02
+    },
+    {
+     "date": "2026-11-16",
+     "price": 990.35
+    },
+    {
+     "date": "2026-11-17",
+     "price": 993.2
+    },
+    {
+     "date": "2026-11-18",
+     "price": 995.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 997.81
+    },
+    {
+     "date": "2026-11-20",
+     "price": 997.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 998.74
+    },
+    {
+     "date": "2026-11-22",
+     "price": 995.83
+    },
+    {
+     "date": "2026-11-23",
+     "price": 996.05
+    },
+    {
+     "date": "2026-11-24",
+     "price": 995.78
+    },
+    {
+     "date": "2026-11-25",
+     "price": 996.81
+    },
+    {
+     "date": "2026-11-26",
+     "price": 997.84
+    },
+    {
+     "date": "2026-11-27",
+     "price": 998.35
+    }
+   ],
+   "rating": 4.7,
+   "review_count": 682,
+   "listing_price": 1018.34
+  },
+  {
+   "id": "wm24",
+   "brand": "LG",
+   "model": "F4DV709H1 Washer-Dryer",
+   "name": "LG F4DV709H1 Washer-Dryer",
+   "type": "washer_dryer",
+   "specs": {
+    "capacity_kg": 10,
+    "width_cm": 60,
+    "depth_cm": 56,
+    "noise_spin_db": null,
+    "energy_class": "E",
+    "max_rpm": 1400
+   },
+   "features": [
+    "Wash & dry 10/6 kg",
+    "Steam",
+    "ThinQ WiFi"
+   ],
+   "offers": [
+    {
+     "shop": "Euronics",
+     "shop_rating": 4.4,
+     "price": 721.88,
+     "shipping": 0,
+     "total": 721.88,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Amazon",
+     "shop_rating": 4.5,
+     "price": 807.52,
+     "shipping": 19.99,
+     "total": 827.51,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 14
+    },
+    {
+     "shop": "AO.de",
+     "shop_rating": 4.7,
+     "price": 781.59,
+     "shipping": 0,
+     "total": 781.59,
+     "delivery": "2-4 working days",
+     "in_stock": false,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 775.86,
+     "shipping": 0,
+     "total": 775.86,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 820.77
+    },
+    {
+     "date": "2026-10-30",
+     "price": 820.27
+    },
+    {
+     "date": "2026-10-31",
+     "price": 814.36
+    },
+    {
+     "date": "2026-11-01",
+     "price": 811.84
+    },
+    {
+     "date": "2026-11-02",
+     "price": 805.48
+    },
+    {
+     "date": "2026-11-03",
+     "price": 801.01
+    },
+    {
+     "date": "2026-11-04",
+     "price": 794.89
+    },
+    {
+     "date": "2026-11-05",
+     "price": 789.82
+    },
+    {
+     "date": "2026-11-06",
+     "price": 789.67
+    },
+    {
+     "date": "2026-11-07",
+     "price": 784.68
+    },
+    {
+     "date": "2026-11-08",
+     "price": 783.91
+    },
+    {
+     "date": "2026-11-09",
+     "price": 781.12
+    },
+    {
+     "date": "2026-11-10",
+     "price": 773.78
+    },
+    {
+     "date": "2026-11-11",
+     "price": 768.18
+    },
+    {
+     "date": "2026-11-12",
+     "price": 767.94
+    },
+    {
+     "date": "2026-11-13",
+     "price": 767.54
+    },
+    {
+     "date": "2026-11-14",
+     "price": 766.19
+    },
+    {
+     "date": "2026-11-15",
+     "price": 759.23
+    },
+    {
+     "date": "2026-11-16",
+     "price": 753.25
+    },
+    {
+     "date": "2026-11-17",
+     "price": 750.54
+    },
+    {
+     "date": "2026-11-18",
+     "price": 750.32
+    },
+    {
+     "date": "2026-11-19",
+     "price": 743.2
+    },
+    {
+     "date": "2026-11-20",
+     "price": 738.24
+    },
+    {
+     "date": "2026-11-21",
+     "price": 738.16
+    },
+    {
+     "date": "2026-11-22",
+     "price": 736.59
+    },
+    {
+     "date": "2026-11-23",
+     "price": 730.73
+    },
+    {
+     "date": "2026-11-24",
+     "price": 729.49
+    },
+    {
+     "date": "2026-11-25",
+     "price": 726.24
+    },
+    {
+     "date": "2026-11-26",
+     "price": 723.23
+    },
+    {
+     "date": "2026-11-27",
+     "price": 721.88
+    }
+   ],
+   "rating": 4.6,
+   "review_count": 550,
+   "listing_price": 721.88
+  },
+  {
+   "id": "wm25",
+   "brand": "Siemens",
+   "model": "WN44G240 iQ500 Washer-Dryer",
+   "name": "Siemens WN44G240 iQ500 Washer-Dryer",
+   "type": "washer_dryer",
+   "specs": {
+    "capacity_kg": 9,
+    "width_cm": 60,
+    "depth_cm": 62,
+    "noise_spin_db": 72,
+    "energy_class": "E",
+    "max_rpm": 1400
+   },
+   "features": [
+    "Wash & dry 9/6 kg",
+    "iQdrive"
+   ],
+   "offers": [
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 928.67,
+     "shipping": 9.99,
+     "total": 938.66,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    },
+    {
+     "shop": "Saturn",
+     "shop_rating": 4.3,
+     "price": 978.69,
+     "shipping": 29.99,
+     "total": 1008.68,
+     "delivery": "1-2 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "Alternate",
+     "shop_rating": 4.6,
+     "price": 1005.9,
+     "shipping": 0,
+     "total": 1005.9,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 1071.85
+    },
+    {
+     "date": "2026-10-30",
+     "price": 1069.47
+    },
+    {
+     "date": "2026-10-31",
+     "price": 1064.27
+    },
+    {
+     "date": "2026-11-01",
+     "price": 1054.78
+    },
+    {
+     "date": "2026-11-02",
+     "price": 1049.55
+    },
+    {
+     "date": "2026-11-03",
+     "price": 1048.98
+    },
+    {
+     "date": "2026-11-04",
+     "price": 1038.94
+    },
+    {
+     "date": "2026-11-05",
+     "price": 1036.69
+    },
+    {
+     "date": "2026-11-06",
+     "price": 1035.31
+    },
+    {
+     "date": "2026-11-07",
+     "price": 1030.36
+    },
+    {
+     "date": "2026-11-08",
+     "price": 1024.77
+    },
+    {
+     "date": "2026-11-09",
+     "price": 1024.41
+    },
+    {
+     "date": "2026-11-10",
+     "price": 1014.78
+    },
+    {
+     "date": "2026-11-11",
+     "price": 1009.5
+    },
+    {
+     "date": "2026-11-12",
+     "price": 1003.46
+    },
+    {
+     "date": "2026-11-13",
+     "price": 1000.31
+    },
+    {
+     "date": "2026-11-14",
+     "price": 995.21
+    },
+    {
+     "date": "2026-11-15",
+     "price": 994.31
+    },
+    {
+     "date": "2026-11-16",
+     "price": 985.1
+    },
+    {
+     "date": "2026-11-17",
+     "price": 976.04
+    },
+    {
+     "date": "2026-11-18",
+     "price": 972.22
+    },
+    {
+     "date": "2026-11-19",
+     "price": 963.13
+    },
+    {
+     "date": "2026-11-20",
+     "price": 956.15
+    },
+    {
+     "date": "2026-11-21",
+     "price": 952.64
+    },
+    {
+     "date": "2026-11-22",
+     "price": 948.34
+    },
+    {
+     "date": "2026-11-23",
+     "price": 941.94
+    },
+    {
+     "date": "2026-11-24",
+     "price": 941.89
+    },
+    {
+     "date": "2026-11-25",
+     "price": 937.47
+    },
+    {
+     "date": "2026-11-26",
+     "price": 932.35
+    },
+    {
+     "date": "2026-11-27",
+     "price": 928.67
+    }
+   ],
+   "rating": 4.0,
+   "review_count": 863,
+   "listing_price": 938.66
+  },
+  {
+   "id": "wm26",
+   "brand": "Bauknecht",
+   "model": "W Active 823 PS",
+   "name": "Bauknecht W Active 823 PS",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8,
+    "width_cm": 60,
+    "depth_cm": 61,
+    "noise_spin_db": 79,
+    "energy_class": "C",
+    "max_rpm": 1200
+   },
+   "features": [
+    "Steam Hygiene"
+   ],
+   "offers": [
+    {
+     "shop": "Expert",
+     "shop_rating": 4.5,
+     "price": 311.23,
+     "shipping": 0,
+     "total": 311.23,
+     "delivery": "3-5 working days",
+     "in_stock": true,
+     "free_return_days": 30
+    },
+    {
+     "shop": "MediaMarkt",
+     "shop_rating": 4.4,
+     "price": 314.55,
+     "shipping": 0,
+     "total": 314.55,
+     "delivery": "approx. 1 week",
+     "in_stock": false,
+     "free_return_days": 14
+    },
+    {
+     "shop": "Otto",
+     "shop_rating": 4.6,
+     "price": 317.48,
+     "shipping": 19.99,
+     "total": 337.47,
+     "delivery": "2-4 working days",
+     "in_stock": true,
+     "free_return_days": 100
+    }
+   ],
+   "price_history": [
+    {
+     "date": "2026-10-29",
+     "price": 349.72
+    },
+    {
+     "date": "2026-10-30",
+     "price": 348.8
+    },
+    {
+     "date": "2026-10-31",
+     "price": 348.15
+    },
+    {
+     "date": "2026-11-01",
+     "price": 346.6
+    },
+    {
+     "date": "2026-11-02",
+     "price": 345.17
+    },
+    {
+     "date": "2026-11-03",
+     "price": 343.66
+    },
+    {
+     "date": "2026-11-04",
+     "price": 341.35
+    },
+    {
+     "date": "2026-11-05",
+     "price": 338.36
+    },
+    {
+     "date": "2026-11-06",
+     "price": 336.17
+    },
+    {
+     "date": "2026-11-07",
+     "price": 335.04
+    },
+    {
+     "date": "2026-11-08",
+     "price": 334.21
+    },
+    {
+     "date": "2026-11-09",
+     "price": 333.77
+    },
+    {
+     "date": "2026-11-10",
+     "price": 332.83
+    },
+    {
+     "date": "2026-11-11",
+     "price": 332.73
+    },
+    {
+     "date": "2026-11-12",
+     "price": 331.4
+    },
+    {
+     "date": "2026-11-13",
+     "price": 329.25
+    },
+    {
+     "date": "2026-11-14",
+     "price": 327.86
+    },
+    {
+     "date": "2026-11-15",
+     "price": 325.28
+    },
+    {
+     "date": "2026-11-16",
+     "price": 324.16
+    },
+    {
+     "date": "2026-11-17",
+     "price": 321.65
+    },
+    {
+     "date": "2026-11-18",
+     "price": 318.78
+    },
+    {
+     "date": "2026-11-19",
+     "price": 318.29
+    },
+    {
+     "date": "2026-11-20",
+     "price": 316.27
+    },
+    {
+     "date": "2026-11-21",
+     "price": 315.52
+    },
+    {
+     "date": "2026-11-22",
+     "price": 314.18
+    },
+    {
+     "date": "2026-11-23",
+     "price": 313.57
+    },
+    {
+     "date": "2026-11-24",
+     "price": 313.09
+    },
+    {
+     "date": "2026-11-25",
+     "price": 313.01
+    },
+    {
+     "date": "2026-11-26",
+     "price": 312.44
+    },
+    {
+     "date": "2026-11-27",
+     "price": 311.23
+    }
+   ],
+   "rating": 4.2,
+   "review_count": 390,
+   "listing_price": 311.23
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{"ts": "2026-11-27T17:56:26", "session": "15d70bcc-b6c0-4cdc-8999-adbd90c8157b", "event": "advisor_response", "type": "question", "n_products": 0, "ms": 315}
+{"ts": "2026-11-27T17:56:26", "session": "15d70bcc-b6c0-4cdc-8999-adbd90c8157b", "event": "chip_impression", "n": 4}
+{"ts": "2026-11-27T17:57:38", "session": "b4db6e97-3fc8-4c97-85f9-a5efb31f7d28", "event": "advisor_start", "entry": "hero"}
+{"ts": "2026-11-27T17:57:39", "session": "b4db6e97-3fc8-4c97-85f9-a5efb31f7d28", "event": "advisor_response", "type": "question", "n_products": 0, "ms": 903}
+{"ts": "2026-11-27T17:57:39", "session": "b4db6e97-3fc8-4c97-85f9-a5efb31f7d28", "event": "chip_impression", "n": 4}
+{"ts": "2026-11-27T17:57:39", "session": "b4db6e97-3fc8-4c97-85f9-a5efb31f7d28", "event": "chip_click", "label": "Standard 60 cm niche"}
+{"ts": "2026-11-27T17:57:39", "session": "b4db6e97-3fc8-4c97-85f9-a5efb31f7d28", "event": "advisor_response", "type": "recommendation", "n_products": 3, "ms": 0}
+{"ts": "2026-11-27T17:57:39", "session": "b4db6e97-3fc8-4c97-85f9-a5efb31f7d28", "event": "product_impression", "id": "wm17"}
+{"ts": "2026-11-27T17:57:39", "session": "b4db6e97-3fc8-4c97-85f9-a5efb31f7d28", "event": "product_impression", "id": "wm09"}
+{"ts": "2026-11-27T17:57:39", "session": "b4db6e97-3fc8-4c97-85f9-a5efb31f7d28", "event": "product_impression", "id": "wm03"}
+{"ts": "2026-11-27T17:57:40", "session": "b4db6e97-3fc8-4c97-85f9-a5efb31f7d28", "event": "compare_open", "ids": ["wm17", "wm09", "wm03"]}
+{"ts": "2026-11-27T17:57:41", "session": "b4db6e97-3fc8-4c97-85f9-a5efb31f7d28", "event": "offer_click", "id": "wm17"}
+{"ts": "2026-11-27T18:00:33", "session": "0e1f6881-0066-4507-803d-8f59b5cbfb4d", "event": "advisor_start", "entry": "hero"}
+{"ts": "2026-11-27T18:00:34", "session": "0e1f6881-0066-4507-803d-8f59b5cbfb4d", "event": "advisor_response", "type": "question", "n_products": 0, "ms": 442}
+{"ts": "2026-11-27T18:00:34", "session": "0e1f6881-0066-4507-803d-8f59b5cbfb4d", "event": "chip_impression", "n": 4}
+{"ts": "2026-11-27T18:00:34", "session": "0e1f6881-0066-4507-803d-8f59b5cbfb4d", "event": "chip_click", "label": "Standard 60 cm niche"}
+{"ts": "2026-11-27T18:00:34", "session": "0e1f6881-0066-4507-803d-8f59b5cbfb4d", "event": "advisor_response", "type": "recommendation", "n_products": 3, "ms": 0}
+{"ts": "2026-11-27T18:00:34", "session": "0e1f6881-0066-4507-803d-8f59b5cbfb4d", "event": "product_impression", "id": "wm17"}
+{"ts": "2026-11-27T18:00:34", "session": "0e1f6881-0066-4507-803d-8f59b5cbfb4d", "event": "product_impression", "id": "wm09"}
+{"ts": "2026-11-27T18:00:34", "session": "0e1f6881-0066-4507-803d-8f59b5cbfb4d", "event": "product_impression", "id": "wm03"}
+{"ts": "2026-11-27T18:00:35", "session": "0e1f6881-0066-4507-803d-8f59b5cbfb4d", "event": "compare_open", "ids": ["wm17", "wm09", "wm03"]}
+{"ts": "2026-11-27T18:00:36", "session": "0e1f6881-0066-4507-803d-8f59b5cbfb4d", "event": "offer_click", "id": "wm17"}
+{"ts": "2026-11-27T18:04:25", "session": "47394442-5223-45ae-a015-fd630086a937", "event": "advisor_start", "entry": "hero"}
+{"ts": "2026-11-27T18:04:25", "session": "47394442-5223-45ae-a015-fd630086a937", "event": "advisor_response", "type": "question", "n_products": 0, "ms": 529}
+{"ts": "2026-11-27T18:04:25", "session": "47394442-5223-45ae-a015-fd630086a937", "event": "chip_impression", "n": 4}
+{"ts": "2026-11-27T18:04:26", "session": "47394442-5223-45ae-a015-fd630086a937", "event": "chip_click", "label": "Standard 60 cm niche"}
+{"ts": "2026-11-27T18:04:26", "session": "47394442-5223-45ae-a015-fd630086a937", "event": "advisor_response", "type": "recommendation", "n_products": 3, "ms": 0}
+{"ts": "2026-11-27T18:04:26", "session": "47394442-5223-45ae-a015-fd630086a937", "event": "product_impression", "id": "HOSFTgPrGafqu29XeHBBg"}
+{"ts": "2026-11-27T18:04:26", "session": "47394442-5223-45ae-a015-fd630086a937", "event": "product_impression", "id": "gmAGuNJvUaTr-1d286oQb"}
+{"ts": "2026-11-27T18:04:26", "session": "47394442-5223-45ae-a015-fd630086a937", "event": "product_impression", "id": "y0t5s7Odz2tZNTab04AsD"}
+{"ts": "2026-11-27T18:04:27", "session": "47394442-5223-45ae-a015-fd630086a937", "event": "compare_open", "ids": ["HOSFTgPrGafqu29XeHBBg", "gmAGuNJvUaTr-1d286oQb", "y0t5s7Odz2tZNTab04AsD"]}
+{"ts": "2026-11-27T18:04:27", "session": "47394442-5223-45ae-a015-fd630086a937", "event": "offer_click", "id": "HOSFTgPrGafqu29XeHBBg"}

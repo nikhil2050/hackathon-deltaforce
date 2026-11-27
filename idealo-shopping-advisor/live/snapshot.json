@@ -1,0 +1,5009 @@
+{
+ "source": "idealo MCP (mcp.idealo.com), country DE",
+ "fetched_at_cet": "27 Nov 2026 18:03 CET",
+ "products": [
+  {
+   "id": "ArReMwSPBANr54T_7WN7e",
+   "productRef": "pr.v1.k1.ArReMwSPBANr54T_7WN7eVT9YorHmTKVZhH0xh6xE_eMiDOUiw",
+   "brand": "Bosch",
+   "model": "WGE02490",
+   "name": "Bosch WGE02490",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 7.0,
+    "width_cm": 59.8,
+    "depth_cm": 58.8,
+    "noise_spin_db": 70.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "EcoSilence Drive",
+    "ActiveWater",
+    "SpeedPerfect"
+   ],
+   "rating": 5,
+   "review_count": 2,
+   "listing_price": 399.0,
+   "offers": [
+    {
+     "shop": "allesfuerzuhause.de",
+     "shop_rating": 4.83,
+     "price": 399.0,
+     "shipping": 59.99,
+     "total": 458.99,
+     "delivery": "Mo. 30.11.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=f13749fda17c2e8e577cc3e53c011df4&categoryId=1941&pos=1&price=399.00&productid=204916643&sid=325043&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "euronics.de",
+     "shop_rating": null,
+     "price": 399.0,
+     "shipping": 59.99,
+     "total": 458.99,
+     "delivery": "Di. 01.12.–Fr. 04.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=78968dbf3a49b83f4c517613ad80576c&categoryId=1941&pos=2&price=399.00&productid=204916643&sid=24111&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "holzleitner.de",
+     "shop_rating": 4.76,
+     "price": 479.0,
+     "shipping": 0.0,
+     "total": 479.0,
+     "delivery": "bis Fr. 04.12.2026",
+     "in_stock": true,
+     "free_return_days": 14,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=2b614987dece77142c336131a11c2d84&categoryId=1941&pos=3&price=479.00&productid=204916643&sid=290913&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 13,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 492.76
+    },
+    {
+     "date": "2026-10-29",
+     "price": 492.76
+    },
+    {
+     "date": "2026-10-30",
+     "price": 399.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 414.94
+    },
+    {
+     "date": "2026-11-11",
+     "price": 423.24
+    },
+    {
+     "date": "2026-11-12",
+     "price": 459.47
+    },
+    {
+     "date": "2026-11-13",
+     "price": 459.47
+    },
+    {
+     "date": "2026-11-14",
+     "price": 459.47
+    },
+    {
+     "date": "2026-11-15",
+     "price": 459.47
+    },
+    {
+     "date": "2026-11-16",
+     "price": 459.47
+    },
+    {
+     "date": "2026-11-17",
+     "price": 459.47
+    },
+    {
+     "date": "2026-11-18",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 399.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204916643_-wge02490-bosch.html",
+   "image": "https://cdn.idealo.com/folder/Product/204916/6/204916643/s1_produktbild_mobil/bosch-wge02490.jpg",
+   "pros": [
+    "Energieeffizienzklasse A für niedrigen Stromverbrauch",
+    "Nachlegefunktion für zusätzliche Wäsche während des Waschgangs",
+    "AquaStop-System zum Schutz vor Wasserschäden"
+   ],
+   "cons": [
+    "begrenzte Auswahl an Spezialprogrammen",
+    "keine App-Anbindung vorhanden"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "Znz2EYEqacomeTH2TmQnj",
+   "productRef": "pr.v1.k1.Znz2EYEqacomeTH2TmQnj__V1nWgXLPTYlBSL8yU8fcWaHyHyw",
+   "brand": "Haier",
+   "model": "HW70-BP14929",
+   "name": "Haier HW70-BP14929",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 7.0,
+    "width_cm": 60.0,
+    "depth_cm": 43.0,
+    "noise_spin_db": 70.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "Steam"
+   ],
+   "rating": null,
+   "review_count": null,
+   "listing_price": 279.0,
+   "offers": [
+    {
+     "shop": "expert.de",
+     "shop_rating": 2.6,
+     "price": 279.0,
+     "shipping": 79.9,
+     "total": 358.9,
+     "delivery": "Do. 03.12.–Mo. 07.12.2026",
+     "in_stock": true,
+     "free_return_days": 14,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=5aa90fa13ea1aecc6a7e2e8f65ee9e06&categoryId=1941&pos=1&price=279.00&productid=204326638&sid=286835&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "kaufland.de",
+     "shop_rating": null,
+     "price": 321.13,
+     "shipping": 0.0,
+     "total": 321.13,
+     "delivery": "Do. 03.12.–Mo. 07.12.2026",
+     "in_stock": true,
+     "free_return_days": 14,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=661146c2fda6dbc2301c8079f0559e14&categoryId=1941&pos=3&price=321.13&productid=204326638&sid=26895&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 4,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 279.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 279.0
+    },
+    {
+     "date": "2026-10-30",
+     "price": 278.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 288.67
+    },
+    {
+     "date": "2026-11-01",
+     "price": 288.67
+    },
+    {
+     "date": "2026-11-02",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 263.12
+    },
+    {
+     "date": "2026-11-18",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 279.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 288.67
+    },
+    {
+     "date": "2026-11-27",
+     "price": 279.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204326638_-hw70-bp14929-haier.html",
+   "image": "https://cdn.idealo.com/folder/Product/204326/6/204326638/s1_produktbild_mobil/haier-hw70-bp14929.jpg",
+   "pros": [
+    "oberste Energieeffizienzklasse A",
+    "viele Waschprogramme und Extras",
+    "mit Dampffunktion"
+   ],
+   "cons": [
+    "lange Waschdauer im Eco-Modus",
+    "ohne Programme für empfindliche Stoffe "
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "iXh5GgVzJT0FgrPwmBTHy",
+   "productRef": "pr.v1.k1.iXh5GgVzJT0FgrPwmBTHy6YBWeow9KHFvNYHi5tAIyumGujT6A",
+   "brand": "LG",
+   "model": "F4WB309YB",
+   "name": "LG F4WB309YB",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9.0,
+    "width_cm": 60.0,
+    "depth_cm": 55.0,
+    "noise_spin_db": 75.0,
+    "energy_class": "A",
+    "max_rpm": 1310.0
+   },
+   "features": [
+    "Steam"
+   ],
+   "rating": null,
+   "review_count": null,
+   "listing_price": 399.0,
+   "offers": [
+    {
+     "shop": "elektroshopwagner.de",
+     "shop_rating": 4.8,
+     "price": 399.0,
+     "shipping": 39.95,
+     "total": 438.95,
+     "delivery": "Do. 03.12.–Fr. 04.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=3ea9ba864ffc1d77afadba114cb6274c&categoryId=1941&pos=1&price=399.00&productid=209922783&sid=10281&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "computeruniverse.net",
+     "shop_rating": 3.78,
+     "price": 419.0,
+     "shipping": 39.99,
+     "total": 458.99,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=cd61ff8d7a8136b801aafa5c3cab4d2d&categoryId=1941&pos=2&price=419.00&productid=209922783&sid=1140&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "cyberport.de",
+     "shop_rating": 3.34,
+     "price": 419.0,
+     "shipping": 39.99,
+     "total": 458.99,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=d91996fb44c16f7731726bfc7a8479e3&categoryId=1941&pos=3&price=419.00&productid=209922783&sid=2400&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 12,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 429.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 429.0
+    },
+    {
+     "date": "2026-10-30",
+     "price": 429.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-09",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 399.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 395.01
+    },
+    {
+     "date": "2026-11-16",
+     "price": 395.01
+    },
+    {
+     "date": "2026-11-17",
+     "price": 395.01
+    },
+    {
+     "date": "2026-11-18",
+     "price": 395.01
+    },
+    {
+     "date": "2026-11-19",
+     "price": 380.05
+    },
+    {
+     "date": "2026-11-20",
+     "price": 380.05
+    },
+    {
+     "date": "2026-11-21",
+     "price": 380.05
+    },
+    {
+     "date": "2026-11-22",
+     "price": 380.05
+    },
+    {
+     "date": "2026-11-23",
+     "price": 380.05
+    },
+    {
+     "date": "2026-11-24",
+     "price": 380.05
+    },
+    {
+     "date": "2026-11-25",
+     "price": 380.05
+    },
+    {
+     "date": "2026-11-26",
+     "price": 380.05
+    },
+    {
+     "date": "2026-11-27",
+     "price": 399.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/209922783_-f4wb309yb-lg-electronics.html",
+   "image": "https://cdn.idealo.com/folder/Product/209922/7/209922783/s1_produktbild_mobil/lg-f4wb309yb.jpg",
+   "pros": [
+    "großes Fassungsvermögen",
+    "Dampffunktion für schonende Wäschepflege",
+    "AquaStop-Vollwasserschutzsystem für hohe Sicherheit"
+   ],
+   "cons": [
+    "lange Programmdauer im Eco-Modus",
+    "Schleuderlautstärke von 75 dB beim Schleudern"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "Fl96APHhrTbUZm4DH8Ux5",
+   "productRef": "pr.v1.k1.Fl96APHhrTbUZm4DH8Ux5VjEhb4IRTbKxiiS8wiJ6RVZCZu0VA",
+   "brand": "PKM",
+   "model": "WA5-1016WT",
+   "name": "PKM WA5-1016WT",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 5.0,
+    "width_cm": 59.5,
+    "depth_cm": 41.0,
+    "noise_spin_db": 76.0,
+    "energy_class": "B",
+    "max_rpm": 1000.0
+   },
+   "features": [
+    "Steam"
+   ],
+   "rating": null,
+   "review_count": null,
+   "listing_price": 170.08,
+   "offers": [
+    {
+     "shop": "energeto.de",
+     "shop_rating": 4.6,
+     "price": 170.08,
+     "shipping": 59.9,
+     "total": 229.98,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=bbfca60aca353f24b0e53182edcab656&categoryId=1941&pos=1&price=170.08&productid=210650070&sid=23197&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "euronics.de",
+     "shop_rating": null,
+     "price": 175.0,
+     "shipping": 59.99,
+     "total": 234.99,
+     "delivery": "Di. 01.12.–Fr. 04.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=4535e728e36e1a1047c5dba42b8a7e6a&categoryId=1941&pos=2&price=175.00&productid=210650070&sid=24111&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "allesfuerzuhause.de",
+     "shop_rating": 4.83,
+     "price": 179.0,
+     "shipping": 59.99,
+     "total": 238.99,
+     "delivery": "Mo. 30.11.–Di. 01.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=4fa6056e8f47881e37eba5496bb9de91&categoryId=1941&pos=3&price=179.00&productid=210650070&sid=325043&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 8,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 184.75
+    },
+    {
+     "date": "2026-10-29",
+     "price": 184.75
+    },
+    {
+     "date": "2026-10-30",
+     "price": 184.75
+    },
+    {
+     "date": "2026-10-31",
+     "price": 184.75
+    },
+    {
+     "date": "2026-11-01",
+     "price": 168.02
+    },
+    {
+     "date": "2026-11-02",
+     "price": 184.75
+    },
+    {
+     "date": "2026-11-03",
+     "price": 168.02
+    },
+    {
+     "date": "2026-11-04",
+     "price": 184.75
+    },
+    {
+     "date": "2026-11-05",
+     "price": 184.75
+    },
+    {
+     "date": "2026-11-06",
+     "price": 184.75
+    },
+    {
+     "date": "2026-11-07",
+     "price": 184.75
+    },
+    {
+     "date": "2026-11-08",
+     "price": 168.02
+    },
+    {
+     "date": "2026-11-09",
+     "price": 168.02
+    },
+    {
+     "date": "2026-11-10",
+     "price": 174.75
+    },
+    {
+     "date": "2026-11-11",
+     "price": 169.5
+    },
+    {
+     "date": "2026-11-12",
+     "price": 169.5
+    },
+    {
+     "date": "2026-11-13",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-14",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 199.74
+    },
+    {
+     "date": "2026-11-16",
+     "price": 199.74
+    },
+    {
+     "date": "2026-11-17",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-18",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 169.75
+    },
+    {
+     "date": "2026-11-20",
+     "price": 169.75
+    },
+    {
+     "date": "2026-11-21",
+     "price": 169.75
+    },
+    {
+     "date": "2026-11-22",
+     "price": 168.75
+    },
+    {
+     "date": "2026-11-23",
+     "price": 168.49
+    },
+    {
+     "date": "2026-11-24",
+     "price": 168.75
+    },
+    {
+     "date": "2026-11-25",
+     "price": 168.75
+    },
+    {
+     "date": "2026-11-26",
+     "price": 168.83
+    },
+    {
+     "date": "2026-11-27",
+     "price": 170.08
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/210650070_-wa5-1016wt-pkm.html",
+   "image": "https://cdn.idealo.com/folder/Product/210650/0/210650070/s1_produktbild_mobil/pkm-wa5-1016wt.jpg",
+   "pros": [
+    "kompakte Bauweise mit nur 41 cm Tiefe",
+    "15 verschiedene Waschprogramme verfügbar",
+    "Trommelmaterial aus Edelstahl"
+   ],
+   "cons": [
+    "geringe Füllmenge von nur 5 kg",
+    "Schleuderwirkungsklasse C (mittelmäßig)"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "IQME0icjkZmWJzM-t6k0C",
+   "productRef": "pr.v1.k1.IQME0icjkZmWJzM-t6k0CLy1QoCk5dxlowZXDl8veDRhx1HXvA",
+   "brand": "OK.",
+   "model": "OWM 6112 A",
+   "name": "OK. OWM 6112 A",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 6.0,
+    "width_cm": 59.2,
+    "depth_cm": 43.5,
+    "noise_spin_db": 72.0,
+    "energy_class": "A",
+    "max_rpm": 1000.0
+   },
+   "features": [
+    "Steam"
+   ],
+   "rating": null,
+   "review_count": null,
+   "listing_price": 199.99,
+   "offers": [
+    {
+     "shop": "mediamarkt.de",
+     "shop_rating": 3.85,
+     "price": 199.99,
+     "shipping": 39.9,
+     "total": 239.89,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=2e42f661c2308c9a97481f514d7c9509&categoryId=1941&pos=1&price=199.99&productid=210087251&sid=285519&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "saturn.de",
+     "shop_rating": 3.64,
+     "price": 199.99,
+     "shipping": 0.0,
+     "total": 199.99,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=a7de419e2f37835de0ef3cf3ff3f0232&categoryId=1941&pos=2&price=199.99&productid=210087251&sid=281846&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 2,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 199.99
+    },
+    {
+     "date": "2026-10-29",
+     "price": 199.99
+    },
+    {
+     "date": "2026-10-31",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-02",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-03",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-04",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-05",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-06",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-07",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-08",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-09",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-10",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-20",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-23",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-24",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 199.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 199.99
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/210087251_-owm-6112-a-ok-haushaltsgeraete.html",
+   "image": "https://cdn.idealo.com/folder/Product/210087/2/210087251/s1_produktbild_mobil/ok-owm-6112-a.jpg",
+   "pros": [
+    "kompakte Bautiefe von nur 43,5 cm",
+    "bürstenloser Motor verbaut",
+    "15 verschiedene Waschprogramme"
+   ],
+   "cons": [
+    "maximale Schleuderdrehzahl 1.000 U/Min",
+    "Schleuderwirkungsklasse C"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "HOSFTgPrGafqu29XeHBBg",
+   "productRef": "pr.v1.k1.HOSFTgPrGafqu29XeHBBgrb4VtQX4JUpuGsf1JzSvDb0UZ2-Pw",
+   "brand": "LG",
+   "model": "F4WV708P1E",
+   "name": "LG F4WV708P1E",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8.0,
+    "width_cm": 60.0,
+    "depth_cm": 56.5,
+    "noise_spin_db": 71.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "AquaLock",
+    "WiFi / app"
+   ],
+   "rating": 4.71,
+   "review_count": 1297,
+   "listing_price": 389.99,
+   "offers": [
+    {
+     "shop": "mediamarkt.de",
+     "shop_rating": 3.85,
+     "price": 389.99,
+     "shipping": 39.9,
+     "total": 429.89,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=7f9200fc79a6635ce6c2a175ad521d4a&categoryId=1941&pos=1&price=389.99&productid=201058959&sid=285519&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "joybuy.de",
+     "shop_rating": 2.32,
+     "price": 424.71,
+     "shipping": 0.0,
+     "total": 424.71,
+     "delivery": "bis Mo. 30.11.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=88daa3f616a37985346efb5bc7772592&categoryId=1941&pos=2&price=424.71&productid=201058959&sid=335764&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 5,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 424.71
+    },
+    {
+     "date": "2026-10-29",
+     "price": 424.71
+    },
+    {
+     "date": "2026-10-30",
+     "price": 424.71
+    },
+    {
+     "date": "2026-10-31",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-01",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-02",
+     "price": 424.7
+    },
+    {
+     "date": "2026-11-03",
+     "price": 424.7
+    },
+    {
+     "date": "2026-11-04",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-05",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-06",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-07",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-08",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-09",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-10",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-11",
+     "price": 429.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 429.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 429.99
+    },
+    {
+     "date": "2026-11-14",
+     "price": 429.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 429.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 389.99
+    },
+    {
+     "date": "2026-11-17",
+     "price": 389.99
+    },
+    {
+     "date": "2026-11-18",
+     "price": 389.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 389.99
+    },
+    {
+     "date": "2026-11-20",
+     "price": 389.99
+    },
+    {
+     "date": "2026-11-21",
+     "price": 389.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-23",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-24",
+     "price": 424.71
+    },
+    {
+     "date": "2026-11-25",
+     "price": 389.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 389.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 389.99
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201058959_-f4wv708p1e-lg-electronics.html",
+   "image": "https://cdn.idealo.com/folder/Product/201058/9/201058959/s1_produktbild_mobil/lg-f4wv708p1e.jpg",
+   "pros": [
+    "sparsam im Strom- und Wasserverbrauch",
+    "sehr gute Programmauswahl",
+    "mit Dampffunktion"
+   ],
+   "cons": [
+    "keine"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "EDHmj1tOpLVmRYtjGqGD9",
+   "productRef": "pr.v1.k1.EDHmj1tOpLVmRYtjGqGD9nn4NYadM66BUSy6Fyjp37Hu-QIzYA",
+   "brand": "Bauknecht",
+   "model": "BPW 814 A",
+   "name": "Bauknecht BPW 814 A",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8.0,
+    "width_cm": 59.5,
+    "depth_cm": 60.5,
+    "noise_spin_db": 76.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "Clean+",
+    "AutoClean"
+   ],
+   "rating": 4.08,
+   "review_count": 350,
+   "listing_price": 299.0,
+   "offers": [
+    {
+     "shop": "avmarkt-select.de",
+     "shop_rating": 3.7,
+     "price": 479.0,
+     "shipping": 0.0,
+     "total": 479.0,
+     "delivery": "Mi. 02.12.–Fr. 04.12.2026",
+     "in_stock": true,
+     "free_return_days": 14,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=8f2970b186cafde61cee49310519ced2&categoryId=1941&pos=3&price=479.00&productid=201895407&sid=326261&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 7,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 359.99
+    },
+    {
+     "date": "2026-10-29",
+     "price": 361.34
+    },
+    {
+     "date": "2026-10-30",
+     "price": 361.34
+    },
+    {
+     "date": "2026-10-31",
+     "price": 361.34
+    },
+    {
+     "date": "2026-11-01",
+     "price": 361.34
+    },
+    {
+     "date": "2026-11-02",
+     "price": 361.34
+    },
+    {
+     "date": "2026-11-03",
+     "price": 361.34
+    },
+    {
+     "date": "2026-11-04",
+     "price": 361.34
+    },
+    {
+     "date": "2026-11-05",
+     "price": 361.34
+    },
+    {
+     "date": "2026-11-06",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-07",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-08",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-09",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-10",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-11",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-12",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-13",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-14",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-15",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-16",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-17",
+     "price": 358.02
+    },
+    {
+     "date": "2026-11-18",
+     "price": 330.33
+    },
+    {
+     "date": "2026-11-19",
+     "price": 330.33
+    },
+    {
+     "date": "2026-11-20",
+     "price": 299.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 299.99
+    },
+    {
+     "date": "2026-11-23",
+     "price": 299.99
+    },
+    {
+     "date": "2026-11-24",
+     "price": 299.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 299.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 299.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 299.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201895407_-bpw-814-a-bauknecht.html",
+   "image": "https://cdn.idealo.com/folder/Product/201895/4/201895407/s1_produktbild_mobil/bauknecht-bpw-814-a.jpg",
+   "pros": [
+    "beste Energieeffizienzklasse A",
+    "mit Fleckenprogramm",
+    "Anti-Allergiestufe"
+   ],
+   "cons": [
+    "keine"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "-yGyih740h9TJVJJCcLEI",
+   "productRef": "pr.v1.k1.-yGyih740h9TJVJJCcLEIMc1cjp0xUjCyY-xLMVfJp4DtCMIIg",
+   "brand": "Miele",
+   "model": "WWA 120 WCS",
+   "name": "Miele WWA 120 WCS",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8.0,
+    "width_cm": 59.6,
+    "depth_cm": 60.0,
+    "noise_spin_db": 72.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [],
+   "rating": 4,
+   "review_count": 6,
+   "listing_price": 699.0,
+   "offers": [
+    {
+     "shop": "mediamarkt.de",
+     "shop_rating": 3.85,
+     "price": 699.0,
+     "shipping": 39.9,
+     "total": 738.9,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=11fb85fc56dceef63ced54ee317d6387&categoryId=1941&pos=1&price=699.00&productid=206144574&sid=285519&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "saturn.de",
+     "shop_rating": 3.64,
+     "price": 699.0,
+     "shipping": 0.0,
+     "total": 699.0,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=25695fe6591c4c2dc69a7bd9df0dbcb1&categoryId=1941&pos=2&price=699.00&productid=206144574&sid=281846&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "euronics.de",
+     "shop_rating": null,
+     "price": 699.0,
+     "shipping": 59.99,
+     "total": 758.99,
+     "delivery": "Di. 01.12.–Fr. 04.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=f234f5d1f061985e527b2ade37a8333a&categoryId=1941&pos=3&price=699.00&productid=206144574&sid=24111&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 11,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 699.99
+    },
+    {
+     "date": "2026-10-29",
+     "price": 714.01
+    },
+    {
+     "date": "2026-10-30",
+     "price": 699.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 779.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 779.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 777.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 725.5
+    },
+    {
+     "date": "2026-11-27",
+     "price": 699.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206144574_-wwa-120-wcs-miele.html",
+   "image": "https://cdn.idealo.com/folder/Product/206144/5/206144574/s1_produktbild_mobil/miele-wwa-120-wcs.jpg",
+   "pros": [
+    "Energieeffizienzklasse A+++",
+    "Schontrommel mit SoftTrommel-Oberfläche",
+    "QuickPowerWash Programm für 1-stündige Wäsche"
+   ],
+   "cons": [
+    "Kapazität nur 7 kg – nicht ideal für große Haushalte"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "3f0WTEi2TGic7vuNhTJF6",
+   "productRef": "pr.v1.k1.3f0WTEi2TGic7vuNhTJF6fbtzQY4UZj_gxDccl-m0-Pag87JgA",
+   "brand": "Siemens",
+   "model": "WM14N22A",
+   "name": "Siemens WM14N22A",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9.0,
+    "width_cm": 59.8,
+    "depth_cm": 59.0,
+    "noise_spin_db": 72.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "SmartFinish",
+    "speedPack L"
+   ],
+   "rating": 4.74,
+   "review_count": 19,
+   "listing_price": 499.0,
+   "offers": [
+    {
+     "shop": "mediamarkt.de",
+     "shop_rating": 3.85,
+     "price": 459.0,
+     "shipping": 39.9,
+     "total": 498.9,
+     "delivery": "bis Fr. 18.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=0fe827f94428866ca50a9053a0aa025c&categoryId=1941&pos=1&price=459.00&productid=209672973&sid=285519&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "saturn.de",
+     "shop_rating": 3.64,
+     "price": 459.0,
+     "shipping": 0.0,
+     "total": 459.0,
+     "delivery": "bis Fr. 18.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=85ed44a94f93cc815ac5cd1a6d64fb1a&categoryId=1941&pos=2&price=459.00&productid=209672973&sid=281846&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "coolblue.de",
+     "shop_rating": 4.64,
+     "price": 499.0,
+     "shipping": 35.0,
+     "total": 534.0,
+     "delivery": "bis Sa. 28.11.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=2ac6a8edd8de24b85b062c603da7ab2b&categoryId=1941&pos=3&price=499.00&productid=209672973&sid=322253&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 5,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 429.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 429.0
+    },
+    {
+     "date": "2026-10-30",
+     "price": 429.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 429.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 459.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 459.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 459.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 459.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 459.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 459.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 459.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/209672973_-wm14n22a-siemens.html",
+   "image": "https://cdn.idealo.com/folder/Product/209672/9/209672973/s1_produktbild_mobil/siemens-wm14n22a.jpg",
+   "pros": [
+    "Fassungsvermögen von 9 kg",
+    "leise im Betrieb",
+    "umfangreiche Sicherheitsfunktionen vorhanden"
+   ],
+   "cons": [
+    "Programmdauer 3:37 h (217 min) im Eco-Programm",
+    "Schleuderwirkungsklasse B"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "_5hOrPYADJ-kwmSPHfMkt",
+   "productRef": "pr.v1.k1._5hOrPYADJ-kwmSPHfMktwCILRX88e6xYWpw5KBhjQL0yeYjDw",
+   "brand": "Bosch",
+   "model": "WAN28271",
+   "name": "Bosch WAN28271",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8.0,
+    "width_cm": 59.8,
+    "depth_cm": 59.0,
+    "noise_spin_db": 70.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "Iron Assist",
+    "SpeedPerfect",
+    "AntiVibrationDesign"
+   ],
+   "rating": null,
+   "review_count": null,
+   "listing_price": 535.0,
+   "offers": [
+    {
+     "shop": "ascasa.de",
+     "shop_rating": 4.33,
+     "price": 535.0,
+     "shipping": 79.0,
+     "total": 614.0,
+     "delivery": "Fr. 04.12.–Mo. 07.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=94a6f3e54d406ef0dfaad3bdab633a48&categoryId=1941&pos=1&price=535.00&productid=207970097&sid=295971&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "meinkuechenstudio.de",
+     "shop_rating": 4.93,
+     "price": 554.54,
+     "shipping": 64.99,
+     "total": 619.53,
+     "delivery": "Mi. 02.12.–Mo. 07.12.2026",
+     "in_stock": true,
+     "free_return_days": 14,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=2ae0c97815881945ec2a5323da690409&categoryId=1941&pos=2&price=554.54&productid=207970097&sid=284053&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "bobselektro.de",
+     "shop_rating": 5,
+     "price": 576.99,
+     "shipping": 75.0,
+     "total": 651.99,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=dc0b2654dc75ba41c007f62fb8ba6fc2&categoryId=1941&pos=3&price=576.99&productid=207970097&sid=283512&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 18,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 537.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 544.0
+    },
+    {
+     "date": "2026-10-30",
+     "price": 544.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 554.5
+    },
+    {
+     "date": "2026-11-01",
+     "price": 554.5
+    },
+    {
+     "date": "2026-11-02",
+     "price": 554.5
+    },
+    {
+     "date": "2026-11-03",
+     "price": 554.5
+    },
+    {
+     "date": "2026-11-04",
+     "price": 554.5
+    },
+    {
+     "date": "2026-11-05",
+     "price": 539.99
+    },
+    {
+     "date": "2026-11-06",
+     "price": 538.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 538.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 538.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 538.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 538.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 537.1
+    },
+    {
+     "date": "2026-11-12",
+     "price": 534.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 526.21
+    },
+    {
+     "date": "2026-11-14",
+     "price": 526.21
+    },
+    {
+     "date": "2026-11-15",
+     "price": 538.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 538.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 538.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 537.15
+    },
+    {
+     "date": "2026-11-19",
+     "price": 537.15
+    },
+    {
+     "date": "2026-11-20",
+     "price": 538.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 538.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 535.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 535.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 470.95
+    },
+    {
+     "date": "2026-11-25",
+     "price": 535.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 535.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 535.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/207970097_-wan28271-bosch.html",
+   "image": "https://cdn.idealo.com/folder/Product/207970/0/207970097/s1_produktbild_mobil/bosch-wan28271.jpg",
+   "pros": [
+    "reduziert Falten deutlich dank Iron Assist",
+    "Nachlegefunktion für vergessene Wäschestücke",
+    "automatische Anpassung des Wasserverbrauchs"
+   ],
+   "cons": [
+    "keine App-Steuerung oder Smarthome-Funktion",
+    "Dampfprogramm verlängert die Gesamtwaschzeit leicht"
+   ],
+   "test_grade": "1,6"
+  },
+  {
+   "id": "y0t5s7Odz2tZNTab04AsD",
+   "productRef": "pr.v1.k1.y0t5s7Odz2tZNTab04AsDsfLkFTGXLxBWO2Ue2-IW4tyXY9oqw",
+   "brand": "Siemens",
+   "model": "WM14N127",
+   "name": "Siemens WM14N127",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8.0,
+    "width_cm": 59.8,
+    "depth_cm": 59.0,
+    "noise_spin_db": 72.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "AutoClean",
+    "AquaStop",
+    "iQdrive"
+   ],
+   "rating": 4.51,
+   "review_count": 45,
+   "listing_price": 419.0,
+   "offers": [
+    {
+     "shop": "computeruniverse.net",
+     "shop_rating": 3.78,
+     "price": 419.0,
+     "shipping": 39.99,
+     "total": 458.99,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=9de0f9be6eb5a61d4b3fb9bf4c9d0e26&categoryId=1941&pos=1&price=419.00&productid=203243840&sid=1140&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "cyberport.de",
+     "shop_rating": 3.34,
+     "price": 419.0,
+     "shipping": 39.99,
+     "total": 458.99,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=e71093d4a30cdf34096ebdbcfe709231&categoryId=1941&pos=2&price=419.00&productid=203243840&sid=2400&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "berlet.de",
+     "shop_rating": 4.77,
+     "price": 449.0,
+     "shipping": 59.9,
+     "total": 508.9,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=cc47228ae6810b31f5e6e769d332daaf&categoryId=1941&pos=3&price=449.00&productid=203243840&sid=10401&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 35,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 444.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 444.0
+    },
+    {
+     "date": "2026-10-30",
+     "price": 462.58
+    },
+    {
+     "date": "2026-10-31",
+     "price": 462.58
+    },
+    {
+     "date": "2026-11-01",
+     "price": 462.58
+    },
+    {
+     "date": "2026-11-02",
+     "price": 461.66
+    },
+    {
+     "date": "2026-11-03",
+     "price": 461.66
+    },
+    {
+     "date": "2026-11-04",
+     "price": 461.66
+    },
+    {
+     "date": "2026-11-05",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 456.29
+    },
+    {
+     "date": "2026-11-16",
+     "price": 458.54
+    },
+    {
+     "date": "2026-11-17",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 444.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 416.87
+    },
+    {
+     "date": "2026-11-20",
+     "price": 416.87
+    },
+    {
+     "date": "2026-11-21",
+     "price": 419.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 419.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 419.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 419.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 419.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 419.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 419.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203243840_-wm14n127-siemens.html",
+   "image": "https://cdn.idealo.com/folder/Product/203243/8/203243840/s1_produktbild_mobil/siemens-wm14n127.jpg",
+   "pros": [
+    "leise und energieeffizient",
+    "knitterfreie Funktion",
+    "zeitsparend"
+   ],
+   "cons": [
+    "keine Innenbeleuchtung",
+    "nicht vernetzbar"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "gmAGuNJvUaTr-1d286oQb",
+   "productRef": "pr.v1.k1.gmAGuNJvUaTr-1d286oQbIV4Yt1Z8dQ4K3VfSlx10MqhvcgNqg",
+   "brand": "Bosch",
+   "model": "WAN28127",
+   "name": "Bosch WAN28127",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8.0,
+    "width_cm": 59.8,
+    "depth_cm": 55.0,
+    "noise_spin_db": 72.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [],
+   "rating": 4.68,
+   "review_count": 25,
+   "listing_price": 440.0,
+   "offers": [
+    {
+     "shop": "computeruniverse.net",
+     "shop_rating": 3.78,
+     "price": 440.0,
+     "shipping": 39.99,
+     "total": 479.99,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=ae6d19b3d6f9b02e76c20d502d74a514&categoryId=1941&pos=1&price=440.00&productid=203261506&sid=1140&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "cyberport.de",
+     "shop_rating": 3.34,
+     "price": 440.0,
+     "shipping": 39.99,
+     "total": 479.99,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=0b56a947c4b445da68e44b1ae236eae9&categoryId=1941&pos=2&price=440.00&productid=203261506&sid=2400&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "berlet.de",
+     "shop_rating": 4.77,
+     "price": 449.0,
+     "shipping": 59.9,
+     "total": 508.9,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=cf7e577f774f66078037ce379f97f70f&categoryId=1941&pos=3&price=449.00&productid=203261506&sid=10401&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 42,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 467.9
+    },
+    {
+     "date": "2026-10-29",
+     "price": 467.9
+    },
+    {
+     "date": "2026-10-30",
+     "price": 475.21
+    },
+    {
+     "date": "2026-10-31",
+     "price": 459.9
+    },
+    {
+     "date": "2026-11-01",
+     "price": 459.9
+    },
+    {
+     "date": "2026-11-02",
+     "price": 460.9
+    },
+    {
+     "date": "2026-11-03",
+     "price": 467.9
+    },
+    {
+     "date": "2026-11-04",
+     "price": 467.9
+    },
+    {
+     "date": "2026-11-05",
+     "price": 449.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 449.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 449.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 449.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 441.66
+    },
+    {
+     "date": "2026-11-10",
+     "price": 441.66
+    },
+    {
+     "date": "2026-11-11",
+     "price": 441.66
+    },
+    {
+     "date": "2026-11-12",
+     "price": 434.01
+    },
+    {
+     "date": "2026-11-13",
+     "price": 434.01
+    },
+    {
+     "date": "2026-11-14",
+     "price": 434.01
+    },
+    {
+     "date": "2026-11-15",
+     "price": 434.01
+    },
+    {
+     "date": "2026-11-16",
+     "price": 434.01
+    },
+    {
+     "date": "2026-11-17",
+     "price": 434.01
+    },
+    {
+     "date": "2026-11-18",
+     "price": 434.01
+    },
+    {
+     "date": "2026-11-19",
+     "price": 424.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 424.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 424.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 424.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 440.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 442.3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 442.3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 440.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 440.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203261506_-wan28127-bosch.html",
+   "image": "https://cdn.idealo.com/folder/Product/203261/5/203261506/s1_produktbild_mobil/bosch-wan28127.jpg",
+   "pros": [
+    "beste Energieeffizienz",
+    "sehr leise",
+    "mit Nachlegefunktion und Dampfprogramm"
+   ],
+   "cons": [
+    "Dampf nicht beliebig zuschaltbar",
+    "nicht App-fähig"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "rrsegg1YpQIN02oBIo7yt",
+   "productRef": "pr.v1.k1.rrsegg1YpQIN02oBIo7ytyIoif_Af-fwshXQZxlhcjkkmOz0Xg",
+   "brand": "Siemens",
+   "model": "WG44G2Z22",
+   "name": "Siemens WG44G2Z22",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9.0,
+    "width_cm": 59.8,
+    "depth_cm": 59.0,
+    "noise_spin_db": 71.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "varioSpeed",
+    "speedPack L",
+    "AquaSecure",
+    "Steam"
+   ],
+   "rating": 4.5,
+   "review_count": 8,
+   "listing_price": 511.89,
+   "offers": [
+    {
+     "shop": "meinkuechenstudio.de",
+     "shop_rating": 4.93,
+     "price": 511.89,
+     "shipping": 64.99,
+     "total": 576.88,
+     "delivery": "Di. 01.12.–Do. 03.12.2026",
+     "in_stock": true,
+     "free_return_days": 14,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=3569e842cf2a90bb72d1910622be4945&categoryId=1941&pos=1&price=511.89&productid=204285005&sid=284053&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "technikdirekt.de",
+     "shop_rating": 5,
+     "price": 557.0,
+     "shipping": 49.99,
+     "total": 606.99,
+     "delivery": "Mi. 02.12.–Fr. 04.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=712b4747fe80ba6c5a00048c6d702674&categoryId=1941&pos=2&price=557.00&productid=204285005&sid=2380&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "enzinger.com",
+     "shop_rating": 4.33,
+     "price": 576.86,
+     "shipping": 0.0,
+     "total": 576.86,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=dc71520c5d77fdff1cc26d1a5f882dde&categoryId=1941&pos=3&price=576.86&productid=204285005&sid=301932&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 30,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 511.64
+    },
+    {
+     "date": "2026-10-29",
+     "price": 511.64
+    },
+    {
+     "date": "2026-10-30",
+     "price": 511.64
+    },
+    {
+     "date": "2026-10-31",
+     "price": 511.64
+    },
+    {
+     "date": "2026-11-01",
+     "price": 511.64
+    },
+    {
+     "date": "2026-11-02",
+     "price": 511.64
+    },
+    {
+     "date": "2026-11-03",
+     "price": 555.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 555.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 555.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 555.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 555.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 555.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 555.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 555.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 536.16
+    },
+    {
+     "date": "2026-11-12",
+     "price": 536.16
+    },
+    {
+     "date": "2026-11-13",
+     "price": 538.33
+    },
+    {
+     "date": "2026-11-14",
+     "price": 538.33
+    },
+    {
+     "date": "2026-11-15",
+     "price": 538.33
+    },
+    {
+     "date": "2026-11-16",
+     "price": 538.33
+    },
+    {
+     "date": "2026-11-17",
+     "price": 538.33
+    },
+    {
+     "date": "2026-11-18",
+     "price": 513.91
+    },
+    {
+     "date": "2026-11-19",
+     "price": 458.98
+    },
+    {
+     "date": "2026-11-20",
+     "price": 512.73
+    },
+    {
+     "date": "2026-11-21",
+     "price": 512.69
+    },
+    {
+     "date": "2026-11-22",
+     "price": 512.67
+    },
+    {
+     "date": "2026-11-23",
+     "price": 558.15
+    },
+    {
+     "date": "2026-11-24",
+     "price": 510.95
+    },
+    {
+     "date": "2026-11-25",
+     "price": 511.96
+    },
+    {
+     "date": "2026-11-26",
+     "price": 511.91
+    },
+    {
+     "date": "2026-11-27",
+     "price": 511.89
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204285005_-wg44g2z22-siemens.html",
+   "image": "https://cdn.idealo.com/folder/Product/204285/0/204285005/s1_produktbild_mobil/siemens-wg44g2z22.jpg",
+   "pros": [
+    "effektive Fleckenentfernung durch Antiflecken-System",
+    "Wassernutzung optimiert durch Beladungssensor",
+    "verkürzte Waschzeit mittels varioSpeed"
+   ],
+   "cons": [
+    "keine WLAN-Fähigkeit",
+    "ohne Imprägnierschutz im Outdoorprogramm"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "71SrLKkne7V3uEmxuO5WN",
+   "productRef": "pr.v1.k1.71SrLKkne7V3uEmxuO5WNGrvw-r2hZ18fWARcPaElUAmxcc8ZQ",
+   "brand": "Bosch",
+   "model": "WAN282ECO5",
+   "name": "Bosch WAN282ECO5",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8.0,
+    "width_cm": 59.8,
+    "depth_cm": 55.0,
+    "noise_spin_db": 71.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "ActiveWater",
+    "EcoSilence Drive",
+    "3D-Aqua Spar-System"
+   ],
+   "rating": 4.82,
+   "review_count": 11,
+   "listing_price": 474.99,
+   "offers": [
+    {
+     "shop": "mediamarkt.de",
+     "shop_rating": 3.85,
+     "price": 474.99,
+     "shipping": 39.9,
+     "total": 514.89,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=de31ee4e876b09bc2ffd7848349ef728&categoryId=1941&pos=1&price=474.99&productid=203682810&sid=285519&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "sabi-online.at (DE)",
+     "shop_rating": 5,
+     "price": 599.0,
+     "shipping": 220.0,
+     "total": 819.0,
+     "delivery": "Fr. 04.12.–Do. 10.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=bb6093f16e7f592313d385b227d8e276&categoryId=1941&pos=2&price=599.00&productid=203682810&sid=326483&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "kaufland.de",
+     "shop_rating": null,
+     "price": 749.99,
+     "shipping": 0.0,
+     "total": 749.99,
+     "delivery": "Mo. 30.11.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 14,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=44821d8a1a9f7524a28eebd58deb9f03&categoryId=1941&pos=3&price=749.99&productid=203682810&sid=26895&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 3,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 749.99
+    },
+    {
+     "date": "2026-10-30",
+     "price": 479.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 749.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 599.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 599.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 599.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 599.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 599.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 599.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 599.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 749.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 749.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 599.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 479.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 479.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 479.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 474.99
+    },
+    {
+     "date": "2026-11-21",
+     "price": 474.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 474.99
+    },
+    {
+     "date": "2026-11-23",
+     "price": 474.99
+    },
+    {
+     "date": "2026-11-24",
+     "price": 474.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 474.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 474.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 474.99
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203682810_-wan282eco5-bosch.html",
+   "image": "https://cdn.idealo.com/folder/Product/203682/8/203682810/s1_produktbild_mobil/bosch-wan282eco5.jpg",
+   "pros": [
+    "leise Betriebsweise durch EcoSilence Drive",
+    "vielfältige Waschprogramme für verschiedene Textilien",
+    "Nachlegefunktion für vergessene Wäschestücke"
+   ],
+   "cons": [
+    "Schleuderwirkungsklasse B",
+    "Schleuderlautstärke von 71 dB(A)"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "-9ESkSTjy5rzVxYDr8OIP",
+   "productRef": "pr.v1.k1.-9ESkSTjy5rzVxYDr8OIPEmRol4Nfyuc6dly4wzpNRyJTChZLg",
+   "brand": "Miele",
+   "model": "WWG 880 WCS",
+   "name": "Miele WWG 880 WCS",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9.0,
+    "width_cm": 59.6,
+    "depth_cm": null,
+    "noise_spin_db": 72.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "TwinDos",
+    "SteamCare",
+    "Waterproof-System",
+    "Steam",
+    "WiFi / app"
+   ],
+   "rating": 5,
+   "review_count": 2,
+   "listing_price": 977.0,
+   "offers": [
+    {
+     "shop": "mediamarkt.de",
+     "shop_rating": 3.85,
+     "price": 977.0,
+     "shipping": 39.9,
+     "total": 1016.9,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=7f1b4a997eef50eec93af1cf2f052b8e&categoryId=1941&pos=1&price=977.00&productid=206195657&sid=285519&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "saturn.de",
+     "shop_rating": 3.64,
+     "price": 977.0,
+     "shipping": 0.0,
+     "total": 977.0,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=99cbe7eaa742d24a5d02dba3bca7efd2&categoryId=1941&pos=2&price=977.00&productid=206195657&sid=281846&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "euronics.de",
+     "shop_rating": null,
+     "price": 977.0,
+     "shipping": 59.9,
+     "total": 1036.9,
+     "delivery": "Di. 01.12.–Fr. 04.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=f1720f5d5ed604522f70738f074082a3&categoryId=1941&pos=3&price=977.00&productid=206195657&sid=24111&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 10,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-10-30",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 1169.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 977.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 977.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206195657_-wwg-880-wcs-miele.html",
+   "image": "https://cdn.idealo.com/folder/Product/206195/6/206195657/s1_produktbild_mobil/miele-wwg-880-wcs.jpg",
+   "pros": [
+    "top Energieeffizienz",
+    "wäscheschonendes Trommeldesign",
+    "mit Dampffunktion"
+   ],
+   "cons": [
+    "Programmvielfalt moderat",
+    "teuer"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "Fx686YEMZp5M7M37YEzor",
+   "productRef": "pr.v1.k1.Fx686YEMZp5M7M37YEzorr5TZl5dFOI8T4U5w0OVnr83SuT1OQ",
+   "brand": "Bosch",
+   "model": "WGB244040",
+   "name": "Bosch WGB244040",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9.0,
+    "width_cm": 59.8,
+    "depth_cm": 59.0,
+    "noise_spin_db": 69.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "HomeConnect",
+    "AntiVibrationDesign",
+    "EcoSilence Drive",
+    "Steam",
+    "WiFi / app"
+   ],
+   "rating": 4.52,
+   "review_count": 81,
+   "listing_price": 734.3,
+   "offers": [
+    {
+     "shop": "computeruniverse.net",
+     "shop_rating": 3.78,
+     "price": 709.32,
+     "shipping": 39.99,
+     "total": 749.31,
+     "delivery": "voraussichtlich verfügbar ab 14.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=125495f66367978fc683d66b6e873ba0&categoryId=1941&pos=1&price=709.32&productid=202482448&sid=1140&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "cyberport.de",
+     "shop_rating": 3.34,
+     "price": 709.32,
+     "shipping": 39.99,
+     "total": 749.31,
+     "delivery": "voraussichtlich verfügbar ab 14.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=eaffea1b01381d08218c5fb76c70ea12&categoryId=1941&pos=2&price=709.32&productid=202482448&sid=2400&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "tandmore.de",
+     "shop_rating": 4.3,
+     "price": 734.3,
+     "shipping": 69.9,
+     "total": 804.2,
+     "delivery": "bis Di. 01.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=2149e6a505f8eda1b4060cfd337b3697&categoryId=1941&pos=3&price=734.30&productid=202482448&sid=299858&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 28,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 725.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 724.84
+    },
+    {
+     "date": "2026-10-30",
+     "price": 724.84
+    },
+    {
+     "date": "2026-10-31",
+     "price": 724.84
+    },
+    {
+     "date": "2026-11-01",
+     "price": 724.84
+    },
+    {
+     "date": "2026-11-02",
+     "price": 724.84
+    },
+    {
+     "date": "2026-11-03",
+     "price": 724.84
+    },
+    {
+     "date": "2026-11-04",
+     "price": 724.85
+    },
+    {
+     "date": "2026-11-05",
+     "price": 725.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 685.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 685.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 699.21
+    },
+    {
+     "date": "2026-11-09",
+     "price": 685.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 685.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 699.21
+    },
+    {
+     "date": "2026-11-12",
+     "price": 699.21
+    },
+    {
+     "date": "2026-11-13",
+     "price": 699.21
+    },
+    {
+     "date": "2026-11-14",
+     "price": 699.21
+    },
+    {
+     "date": "2026-11-15",
+     "price": 699.21
+    },
+    {
+     "date": "2026-11-16",
+     "price": 699.21
+    },
+    {
+     "date": "2026-11-17",
+     "price": 685.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 699.21
+    },
+    {
+     "date": "2026-11-19",
+     "price": 674.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 674.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 674.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 674.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 674.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 709.32
+    },
+    {
+     "date": "2026-11-25",
+     "price": 709.32
+    },
+    {
+     "date": "2026-11-26",
+     "price": 709.32
+    },
+    {
+     "date": "2026-11-27",
+     "price": 709.32
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202482448_-wgb244040-bosch.html",
+   "image": "https://cdn.idealo.com/folder/Product/202482/4/202482448/s1_produktbild_mobil/bosch-wgb244040.jpg",
+   "pros": [
+    "beste Energieeffizienz",
+    "mit Photovoltaikanlage optimierbar",
+    "extrem leise"
+   ],
+   "cons": [
+    "für einige Funktionen und Programme Smartphone nötig",
+    "kein Warmwasseranschluss"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "7s4J9A4qxtmfotJSGg_c2",
+   "productRef": "pr.v1.k1.7s4J9A4qxtmfotJSGg_c2hDaQ__LQ-mboV7fVZ2cU418Y5_mDQ",
+   "brand": "Miele",
+   "model": "WWE 460 WPS",
+   "name": "Miele WWE 460 WPS",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 8.0,
+    "width_cm": 60.0,
+    "depth_cm": 64.0,
+    "noise_spin_db": 68.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "Waterproof-System",
+    "QuickPowerWash",
+    "DirectSensor",
+    "Steam",
+    "WiFi / app"
+   ],
+   "rating": null,
+   "review_count": null,
+   "listing_price": 1049.0,
+   "offers": [
+    {
+     "shop": "mediamarkt.de",
+     "shop_rating": 3.85,
+     "price": 1049.0,
+     "shipping": 39.9,
+     "total": 1088.9,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=b97201e3445ff5a6900af3b3279704b9&categoryId=1941&pos=1&price=1049.00&productid=203139960&sid=285519&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "euronics.de",
+     "shop_rating": null,
+     "price": 1119.0,
+     "shipping": 59.99,
+     "total": 1178.99,
+     "delivery": "Mi. 02.12.–Fr. 04.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=8ca3f48ec39fd9e7bda9be48dbafb138&categoryId=1941&pos=2&price=1119.00&productid=203139960&sid=24111&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 3,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 1199.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 1173.01
+    },
+    {
+     "date": "2026-10-30",
+     "price": 999.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 996.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 1049.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203139960_-wwe-460-wps-miele.html",
+   "image": "https://cdn.idealo.com/folder/Product/203139/9/203139960/s1_produktbild_mobil/miele-wwe-460-wps.jpg",
+   "pros": [
+    "sorgt für sehr saubere Wäsche",
+    "gute Handhabung",
+    "wasser- und stromsparend"
+   ],
+   "cons": [
+    "langwierige Waschgänge"
+   ],
+   "test_grade": "1,7"
+  },
+  {
+   "id": "S-XbfyEIWXrca77Zu-gAK",
+   "productRef": "pr.v1.k1.S-XbfyEIWXrca77Zu-gAKqvXdxfDq0nvsd9G1fwFuE84pLh5Sw",
+   "brand": "Bosch",
+   "model": "WGB244071",
+   "name": "Bosch WGB244071",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 9.0,
+    "width_cm": 59.8,
+    "depth_cm": 59.0,
+    "noise_spin_db": 69.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "HomeConnect",
+    "ActiveWater",
+    "Iron Assist",
+    "Steam",
+    "WiFi / app"
+   ],
+   "rating": 4.8,
+   "review_count": 10,
+   "listing_price": 844.9,
+   "offers": [
+    {
+     "shop": "ascasa.de",
+     "shop_rating": 4.33,
+     "price": 810.0,
+     "shipping": 79.0,
+     "total": 889.0,
+     "delivery": "Di. 22.12.–Mi. 06.01.2027",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=72fab0940d6cf0a23bb39e2d340982c1&categoryId=1941&pos=1&price=810.00&productid=204771234&sid=295971&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "bobselektro.de",
+     "shop_rating": 5,
+     "price": 844.0,
+     "shipping": 75.0,
+     "total": 919.0,
+     "delivery": "Di. 22.12.–Mi. 06.01.2027",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=1b9353a50311cade77f0c6a0546b1897&categoryId=1941&pos=2&price=844.00&productid=204771234&sid=283512&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "hornbach.de",
+     "shop_rating": 1.9,
+     "price": 844.9,
+     "shipping": 39.0,
+     "total": 883.9,
+     "delivery": "bis Di. 01.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=7e87e6ca0adc9c08549012457e8e8049&categoryId=1941&pos=3&price=844.90&productid=204771234&sid=278747&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 19,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 829.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 829.0
+    },
+    {
+     "date": "2026-10-30",
+     "price": 829.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 838.8
+    },
+    {
+     "date": "2026-11-01",
+     "price": 838.8
+    },
+    {
+     "date": "2026-11-02",
+     "price": 838.8
+    },
+    {
+     "date": "2026-11-03",
+     "price": 838.8
+    },
+    {
+     "date": "2026-11-04",
+     "price": 838.8
+    },
+    {
+     "date": "2026-11-05",
+     "price": 838.8
+    },
+    {
+     "date": "2026-11-06",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 814.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 810.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 810.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 700.95
+    },
+    {
+     "date": "2026-11-25",
+     "price": 810.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 810.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 810.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204771234_-wgb244071-bosch.html",
+   "image": "https://cdn.idealo.com/folder/Product/204771/2/204771234/s1_produktbild_mobil/bosch-wgb244071.jpg",
+   "pros": [
+    "vielfältige Waschprogramme für verschiedene Stoffarten",
+    "Energieeffizienzklasse A für  einen niedrigen Verbrauch",
+    "Smart-Home-fähig mit WLAN und App-Steuerung"
+   ],
+   "cons": [
+    "nur für technisch versierte Anwender:innen"
+   ],
+   "test_grade": "1,8"
+  },
+  {
+   "id": "Ooh8vSlHbLykK6l7Sni97",
+   "productRef": "pr.v1.k1.Ooh8vSlHbLykK6l7Sni97kxz8scFdGjtt4lxiVMYTG5eQgT1_A",
+   "brand": "Haier",
+   "model": "HAMQD 410CBL9GN-84",
+   "name": "Haier HAMQD 410CBL9GN-84",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 10.0,
+    "width_cm": 60.0,
+    "depth_cm": 59.5,
+    "noise_spin_db": 68.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "Smart Wash",
+    "AutoDose",
+    "AquaStop",
+    "WiFi / app"
+   ],
+   "rating": 4.38,
+   "review_count": 8,
+   "listing_price": 999.0,
+   "offers": [
+    {
+     "shop": "kaufland.de",
+     "shop_rating": null,
+     "price": 975.0,
+     "shipping": 0.0,
+     "total": 975.0,
+     "delivery": "Do. 03.12.–Mo. 07.12.2026",
+     "in_stock": true,
+     "free_return_days": 14,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=ad3267d4c72f12e3a1333cd7d2c6fd00&categoryId=1941&pos=1&price=975.00&productid=209984735&sid=26895&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 8,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 999.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 999.0
+    },
+    {
+     "date": "2026-10-30",
+     "price": 999.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 949.05
+    },
+    {
+     "date": "2026-11-09",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 949.05
+    },
+    {
+     "date": "2026-11-16",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 999.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 975.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/209984735_-hamqd-410cbl9gn-84-haier.html",
+   "image": "https://cdn.idealo.com/folder/Product/209984/7/209984735/s1_produktbild_mobil/haier-hamqd-410cbl9gn-84.jpg",
+   "pros": [
+    "innovative 3-Trommel-Lösung",
+    "Trommeln unabhängig voneinander nutzbar",
+    "top Energieeffizienz"
+   ],
+   "cons": [
+    "Zusatztrommeln sehr klein",
+    "ohne Dampffunktion"
+   ],
+   "test_grade": "1,5"
+  },
+  {
+   "id": "Q59tFoAH4C8zcI3VO1aYT",
+   "productRef": "pr.v1.k1.Q59tFoAH4C8zcI3VO1aYTyL-fDf7NIDnC6VdLbeEkVNiw__XDQ",
+   "brand": "Bauknecht",
+   "model": "WMT Eco Star 626 A",
+   "name": "Bauknecht WMT Eco Star 626 A",
+   "type": "top",
+   "specs": {
+    "capacity_kg": 6.0,
+    "width_cm": 40.0,
+    "depth_cm": 60.0,
+    "noise_spin_db": 79.0,
+    "energy_class": "A",
+    "max_rpm": 1200.0
+   },
+   "features": [],
+   "rating": null,
+   "review_count": null,
+   "listing_price": 325.5,
+   "offers": [
+    {
+     "shop": "Bauknecht",
+     "shop_rating": 3.67,
+     "price": 325.5,
+     "shipping": 0.0,
+     "total": 325.5,
+     "delivery": "Do. 03.12.–Sa. 05.12.2026",
+     "in_stock": true,
+     "free_return_days": 14,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=0f01ede2e36d9ec64c8ac60fe797b42f&categoryId=1941&pos=1&price=325.50&productid=205774310&sid=327895&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "mediamarkt.de",
+     "shop_rating": 3.85,
+     "price": 439.0,
+     "shipping": 39.9,
+     "total": 478.9,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=04f2c4b757e3de6e464a8012fb6e52a4&categoryId=1941&pos=2&price=439.00&productid=205774310&sid=285519&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "saturn.de",
+     "shop_rating": 3.64,
+     "price": 439.0,
+     "shipping": 0.0,
+     "total": 439.0,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=5650641619d06745f56cf460d1a05f93&categoryId=1941&pos=3&price=439.00&productid=205774310&sid=281846&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 10,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 445.56
+    },
+    {
+     "date": "2026-10-29",
+     "price": 445.56
+    },
+    {
+     "date": "2026-10-30",
+     "price": 445.56
+    },
+    {
+     "date": "2026-10-31",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-01",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-02",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-03",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-04",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-05",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-06",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-07",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-08",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-09",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-10",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-11",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-12",
+     "price": 449.93
+    },
+    {
+     "date": "2026-11-13",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-14",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-15",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-16",
+     "price": 445.56
+    },
+    {
+     "date": "2026-11-17",
+     "price": 459.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 449.1
+    },
+    {
+     "date": "2026-11-19",
+     "price": 449.1
+    },
+    {
+     "date": "2026-11-20",
+     "price": 325.5
+    },
+    {
+     "date": "2026-11-21",
+     "price": 325.5
+    },
+    {
+     "date": "2026-11-22",
+     "price": 325.5
+    },
+    {
+     "date": "2026-11-23",
+     "price": 325.5
+    },
+    {
+     "date": "2026-11-24",
+     "price": 325.5
+    },
+    {
+     "date": "2026-11-25",
+     "price": 325.5
+    },
+    {
+     "date": "2026-11-26",
+     "price": 439.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 325.5
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/205774310_-wmt-eco-star-626-a-bauknecht.html",
+   "image": "https://cdn.idealo.com/folder/Product/205774/3/205774310/s1_produktbild_mobil/bauknecht-wmt-eco-star-626-a.jpg",
+   "pros": [
+    "kompakte Bauweise (40 cm breit) ideal für enge Räume",
+    "Energieeffizienzklasse A (aktuelle EU-Skala A-G)",
+    "Wasserschutzsystem mit AquaStop und Kindersicherung"
+   ],
+   "cons": [
+    "Schleuderwirkungsklasse B (höhere Restfeuchtigkeit)",
+    "lange Waschdauer von 195 Minuten im Standardprogramm"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "bTdVB6xOgbeOGnc5qdrfD",
+   "productRef": "pr.v1.k1.bTdVB6xOgbeOGnc5qdrfDfiQ3zE1tVeesoXZ92mtFQXgn2K6qA",
+   "brand": "AEG",
+   "model": "LTR6A60370",
+   "name": "AEG LTR6A60370",
+   "type": "top",
+   "specs": {
+    "capacity_kg": 7.0,
+    "width_cm": 39.7,
+    "depth_cm": 59.9,
+    "noise_spin_db": 79.0,
+    "energy_class": "A",
+    "max_rpm": 1300.0
+   },
+   "features": [
+    "ProSense",
+    "Woolmark Green"
+   ],
+   "rating": 4.28,
+   "review_count": 95,
+   "listing_price": 519.0,
+   "offers": [
+    {
+     "shop": "joybuy.de",
+     "shop_rating": 2.32,
+     "price": 519.0,
+     "shipping": 0.0,
+     "total": 519.0,
+     "delivery": "bis Mo. 30.11.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=ac93812b90864a1c34a00431bc4e3553&categoryId=1941&pos=1&price=519.00&productid=203996060&sid=335764&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "mediamarkt.de",
+     "shop_rating": 3.85,
+     "price": 519.0,
+     "shipping": 39.9,
+     "total": 558.9,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=68fe98932448fe9f2c1abad731f728ed&categoryId=1941&pos=2&price=519.00&productid=203996060&sid=285519&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "saturn.de",
+     "shop_rating": 3.64,
+     "price": 519.0,
+     "shipping": 0.0,
+     "total": 519.0,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=18eb3f65cc6c27a66b54c70813a94177&categoryId=1941&pos=3&price=519.00&productid=203996060&sid=281846&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 12,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 527.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 527.0
+    },
+    {
+     "date": "2026-10-30",
+     "price": 527.0
+    },
+    {
+     "date": "2026-10-31",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 527.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 519.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 519.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 519.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 519.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 519.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 519.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 519.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 493.05
+    },
+    {
+     "date": "2026-11-24",
+     "price": 493.05
+    },
+    {
+     "date": "2026-11-25",
+     "price": 493.05
+    },
+    {
+     "date": "2026-11-26",
+     "price": 493.05
+    },
+    {
+     "date": "2026-11-27",
+     "price": 519.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203996060_-ltr6a60370-aeg-electrolux.html",
+   "image": "https://cdn.idealo.com/folder/Product/203996/0/203996060/s1_produktbild_mobil/aeg-ltr6a60370.jpg",
+   "pros": [
+    "beste Energieeffizienz",
+    "mit Nachlegefunktion",
+    "mit Fleckenautomatik"
+   ],
+   "cons": [
+    "könnte leiser schleudern",
+    "ohne App-Anbindung"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "cMS2OktXBhnT_CymbHbcm",
+   "productRef": "pr.v1.k1.cMS2OktXBhnT_CymbHbcmB07915Uwhvx8--wwkyoLYJrAg3EDw",
+   "brand": "Gorenje",
+   "model": "WNHEI74SAPS/DE",
+   "name": "Gorenje WNHEI74SAPS/DE",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 7.0,
+    "width_cm": 59.5,
+    "depth_cm": 47.0,
+    "noise_spin_db": 76.0,
+    "energy_class": "A",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "AquaStop",
+    "WaveActive",
+    "SterilTub",
+    "Steam"
+   ],
+   "rating": 4.65,
+   "review_count": 85,
+   "listing_price": 279.99,
+   "offers": [
+    {
+     "shop": "joybuy.de",
+     "shop_rating": 2.32,
+     "price": 279.99,
+     "shipping": 0.0,
+     "total": 279.99,
+     "delivery": "bis Mo. 30.11.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=8b8cb96798e945f3ecc250bed6fe5795&categoryId=1941&pos=1&price=279.99&productid=202091329&sid=335764&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "poco.de",
+     "shop_rating": 1.13,
+     "price": 279.99,
+     "shipping": 39.0,
+     "total": 318.99,
+     "delivery": "Fr. 04.12.–Do. 10.12.2026",
+     "in_stock": true,
+     "free_return_days": 14,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=8049038d81252a955c1702631eeb816f&categoryId=1941&pos=2&price=279.99&productid=202091329&sid=315933&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "elektrodiscounter24.com",
+     "shop_rating": 4.85,
+     "price": 325.94,
+     "shipping": 99.0,
+     "total": 424.94,
+     "delivery": "Di. 01.12.–Mo. 07.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=9f5c4a4b6b5a624404c27329cc826379&categoryId=1941&pos=3&price=325.94&productid=202091329&sid=335193&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 7,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 279.99
+    },
+    {
+     "date": "2026-10-29",
+     "price": 279.99
+    },
+    {
+     "date": "2026-10-30",
+     "price": 279.99
+    },
+    {
+     "date": "2026-10-31",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-02",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-03",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-04",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-05",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-06",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-07",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-08",
+     "price": 269.99
+    },
+    {
+     "date": "2026-11-09",
+     "price": 269.99
+    },
+    {
+     "date": "2026-11-10",
+     "price": 269.99
+    },
+    {
+     "date": "2026-11-11",
+     "price": 269.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 269.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 269.99
+    },
+    {
+     "date": "2026-11-14",
+     "price": 269.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 269.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 269.99
+    },
+    {
+     "date": "2026-11-17",
+     "price": 279.5
+    },
+    {
+     "date": "2026-11-18",
+     "price": 279.5
+    },
+    {
+     "date": "2026-11-19",
+     "price": 279.5
+    },
+    {
+     "date": "2026-11-20",
+     "price": 279.5
+    },
+    {
+     "date": "2026-11-21",
+     "price": 279.5
+    },
+    {
+     "date": "2026-11-22",
+     "price": 279.5
+    },
+    {
+     "date": "2026-11-23",
+     "price": 279.49
+    },
+    {
+     "date": "2026-11-24",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 279.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 279.99
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/202091329_-wnhei74saps-de-gorenje.html",
+   "image": "https://cdn.idealo.com/folder/Product/202091/3/202091329/s1_produktbild_mobil/gorenje-wnhei74saps-de.jpg",
+   "pros": [
+    "beste Energieeffizienzklasse",
+    "mit Tierhaarentfernungsprogramm und Dampffunktion"
+   ],
+   "cons": [
+    "keine Nachlegefunktion",
+    "nicht WLAN-fähig"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "zKvZGsfHZSRJ6CpcOLFSz",
+   "productRef": "pr.v1.k1.zKvZGsfHZSRJ6CpcOLFSzzmhB2XaL7MKVFK7k59Ir6_mpcxFDw",
+   "brand": "Candy",
+   "model": "EY 27SE7-S",
+   "name": "Candy EY 27SE7-S",
+   "type": "front",
+   "specs": {
+    "capacity_kg": 7.0,
+    "width_cm": 46.7,
+    "depth_cm": 46.7,
+    "noise_spin_db": 72.0,
+    "energy_class": "A",
+    "max_rpm": 1200.0
+   },
+   "features": [],
+   "rating": null,
+   "review_count": null,
+   "listing_price": 388.0,
+   "offers": [
+    {
+     "shop": "kaufland.de",
+     "shop_rating": null,
+     "price": 388.0,
+     "shipping": 0.0,
+     "total": 388.0,
+     "delivery": "Do. 03.12.–Sa. 05.12.2026",
+     "in_stock": true,
+     "free_return_days": 14,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=baebfab5f6fb9059bfe9b4843a5aea01&categoryId=1941&pos=1&price=388.00&productid=209871467&sid=26895&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 1,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 479.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 479.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 479.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 479.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 388.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 388.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 388.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 388.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/209871467_-ey-27se7-s-candy.html",
+   "image": "https://cdn.idealo.com/folder/Product/209871/4/209871467/s1_produktbild_mobil/candy-ey-27se7-s.jpg",
+   "pros": [],
+   "cons": [],
+   "test_grade": null
+  },
+  {
+   "id": "Ras0pJbE8e8XYd0ywrRj1",
+   "productRef": "pr.v1.k1.Ras0pJbE8e8XYd0ywrRj1uQJyK2lu5LOIiLuONw1efRNqU5tBQ",
+   "brand": "Bauknecht",
+   "model": "WAT DR 23 C",
+   "name": "Bauknecht WAT DR 23 C",
+   "type": "top",
+   "specs": {
+    "capacity_kg": 6.0,
+    "width_cm": 40.0,
+    "depth_cm": 60.0,
+    "noise_spin_db": 76.0,
+    "energy_class": "C",
+    "max_rpm": 1200.0
+   },
+   "features": [
+    "FreshFinish"
+   ],
+   "rating": null,
+   "review_count": null,
+   "listing_price": 340.0,
+   "offers": [
+    {
+     "shop": "mediamarkt.de",
+     "shop_rating": 3.85,
+     "price": 340.0,
+     "shipping": 39.9,
+     "total": 379.9,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=8e97db47260cd993184e512b3416f764&categoryId=1941&pos=1&price=340.00&productid=203172955&sid=285519&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "saturn.de",
+     "shop_rating": 3.64,
+     "price": 340.0,
+     "shipping": 0.0,
+     "total": 340.0,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=8743329091c81fc78617ed3309b60301&categoryId=1941&pos=2&price=340.00&productid=203172955&sid=281846&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "allesfuerzuhause.de",
+     "shop_rating": 4.83,
+     "price": 348.99,
+     "shipping": 59.99,
+     "total": 408.98,
+     "delivery": "Mo. 30.11.–Di. 01.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=9e341b200a47eb8f2fdc043ab85e5038&categoryId=1941&pos=3&price=348.99&productid=203172955&sid=325043&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 6,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 369.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 369.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 399.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 399.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 399.99
+    },
+    {
+     "date": "2026-11-17",
+     "price": 393.75
+    },
+    {
+     "date": "2026-11-18",
+     "price": 339.75
+    },
+    {
+     "date": "2026-11-19",
+     "price": 337.17
+    },
+    {
+     "date": "2026-11-20",
+     "price": 333.9
+    },
+    {
+     "date": "2026-11-21",
+     "price": 333.9
+    },
+    {
+     "date": "2026-11-22",
+     "price": 333.9
+    },
+    {
+     "date": "2026-11-23",
+     "price": 333.9
+    },
+    {
+     "date": "2026-11-24",
+     "price": 337.17
+    },
+    {
+     "date": "2026-11-25",
+     "price": 337.17
+    },
+    {
+     "date": "2026-11-26",
+     "price": 340.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 340.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203172955_-wat-dr-23-c-bauknecht.html",
+   "image": "https://cdn.idealo.com/folder/Product/203172/9/203172955/s1_produktbild_mobil/bauknecht-wat-dr-23-c.jpg",
+   "pros": [
+    "vielfältige Waschprogramme für verschiedene Bedürfnisse",
+    "FreshFinish-Funktion verhindert Knitterfalten",
+    "Antiflecken-Programm entfernt über 100 Fleckenarten bei 20°C"
+   ],
+   "cons": [
+    "Energieeffizienzklasse C",
+    "begrenzte Füllmenge von 6 kg"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "EhXOGBYn4iw4HGviG_nxz",
+   "productRef": "pr.v1.k1.EhXOGBYn4iw4HGviG_nxz1jwxpby0b0NmdH6eqhX_v59Slk-_w",
+   "brand": "LG",
+   "model": "W4WR7096YB",
+   "name": "LG W4WR7096YB",
+   "type": "washer_dryer",
+   "specs": {
+    "capacity_kg": 9.0,
+    "width_cm": 60.0,
+    "depth_cm": 57.0,
+    "noise_spin_db": null,
+    "energy_class": "D",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "TurboWash",
+    "Inverter Direct Drive",
+    "AquaLock",
+    "Steam",
+    "WiFi / app"
+   ],
+   "rating": 4.28,
+   "review_count": 112,
+   "listing_price": 569.99,
+   "offers": [
+    {
+     "shop": "mediamarkt.de",
+     "shop_rating": 3.85,
+     "price": 569.99,
+     "shipping": 39.9,
+     "total": 609.89,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=bfa1792321c476143e8cf92d413699e8&categoryId=3959&pos=2&price=569.99&productid=203282452&sid=285519&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "saturn.de",
+     "shop_rating": 3.64,
+     "price": 569.99,
+     "shipping": 0.0,
+     "total": 569.99,
+     "delivery": "bis Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=91ab944baa1e31ed09798441928081a4&categoryId=3959&pos=3&price=569.99&productid=203282452&sid=281846&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 5,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 621.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 621.0
+    },
+    {
+     "date": "2026-10-30",
+     "price": 626.95
+    },
+    {
+     "date": "2026-10-31",
+     "price": 626.95
+    },
+    {
+     "date": "2026-11-01",
+     "price": 626.95
+    },
+    {
+     "date": "2026-11-02",
+     "price": 626.95
+    },
+    {
+     "date": "2026-11-03",
+     "price": 626.95
+    },
+    {
+     "date": "2026-11-04",
+     "price": 626.95
+    },
+    {
+     "date": "2026-11-05",
+     "price": 626.95
+    },
+    {
+     "date": "2026-11-07",
+     "price": 626.96
+    },
+    {
+     "date": "2026-11-08",
+     "price": 626.96
+    },
+    {
+     "date": "2026-11-09",
+     "price": 626.96
+    },
+    {
+     "date": "2026-11-10",
+     "price": 626.96
+    },
+    {
+     "date": "2026-11-11",
+     "price": 626.96
+    },
+    {
+     "date": "2026-11-12",
+     "price": 626.96
+    },
+    {
+     "date": "2026-11-13",
+     "price": 626.96
+    },
+    {
+     "date": "2026-11-14",
+     "price": 626.96
+    },
+    {
+     "date": "2026-11-15",
+     "price": 626.96
+    },
+    {
+     "date": "2026-11-16",
+     "price": 569.99
+    },
+    {
+     "date": "2026-11-17",
+     "price": 569.99
+    },
+    {
+     "date": "2026-11-18",
+     "price": 569.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 569.99
+    },
+    {
+     "date": "2026-11-20",
+     "price": 569.99
+    },
+    {
+     "date": "2026-11-21",
+     "price": 569.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 569.99
+    },
+    {
+     "date": "2026-11-23",
+     "price": 569.99
+    },
+    {
+     "date": "2026-11-24",
+     "price": 569.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 569.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 569.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 569.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203282452_-w4wr7096yb-lg-electronics.html",
+   "image": "https://cdn.idealo.com/folder/Product/203282/4/203282452/s1_produktbild_mobil/lg-w4wr7096yb.jpg",
+   "pros": [
+    "optimal für große Haushalte",
+    "solides Programmspektrum",
+    "per WLAN steuerbar"
+   ],
+   "cons": [
+    "technische Defizite"
+   ],
+   "test_grade": "2,1"
+  },
+  {
+   "id": "IJDkfduSAIuIyRb_OCNv1",
+   "productRef": "pr.v1.k1.IJDkfduSAIuIyRb_OCNv1nuR437ieBXY0CvFDWLK-UOFmBYrWw",
+   "brand": "Hisense",
+   "model": "WD3S8043BW3",
+   "name": "Hisense WD3S8043BW3",
+   "type": "washer_dryer",
+   "specs": {
+    "capacity_kg": 8.0,
+    "width_cm": 59.5,
+    "depth_cm": 51.0,
+    "noise_spin_db": null,
+    "energy_class": "D",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "Smart Pairing",
+    "WiFi / app"
+   ],
+   "rating": 4.53,
+   "review_count": 19,
+   "listing_price": 394.9,
+   "offers": [
+    {
+     "shop": "homeofkitchen.shop",
+     "shop_rating": 4.8,
+     "price": 369.88,
+     "shipping": 69.0,
+     "total": 438.88,
+     "delivery": "Fr. 04.12.–Do. 10.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=57ed658940e4715ef2f56cc5aaf73906&categoryId=3959&pos=2&price=369.88&productid=204063102&sid=320852&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "moebelplus.de",
+     "shop_rating": 4.25,
+     "price": 394.9,
+     "shipping": 69.9,
+     "total": 464.8,
+     "delivery": "Di. 01.12.–Mi. 02.12.2026",
+     "in_stock": true,
+     "free_return_days": 30,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=c53948569ab174ff88c5b4d4bf3cbb3d&categoryId=3959&pos=3&price=394.90&productid=204063102&sid=27072&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 16,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 394.9
+    },
+    {
+     "date": "2026-10-29",
+     "price": 394.9
+    },
+    {
+     "date": "2026-10-30",
+     "price": 394.9
+    },
+    {
+     "date": "2026-10-31",
+     "price": 394.9
+    },
+    {
+     "date": "2026-11-01",
+     "price": 394.9
+    },
+    {
+     "date": "2026-11-02",
+     "price": 394.9
+    },
+    {
+     "date": "2026-11-03",
+     "price": 394.9
+    },
+    {
+     "date": "2026-11-04",
+     "price": 394.9
+    },
+    {
+     "date": "2026-11-05",
+     "price": 394.9
+    },
+    {
+     "date": "2026-11-06",
+     "price": 380.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 380.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 380.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 380.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 380.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 380.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 380.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 380.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 380.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 394.9
+    },
+    {
+     "date": "2026-11-16",
+     "price": 394.9
+    },
+    {
+     "date": "2026-11-17",
+     "price": 366.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 366.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 366.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 366.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 366.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 366.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 366.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 366.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 366.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 366.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 366.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204063102_-wd3s8043bw3-hisense.html",
+   "image": "https://cdn.idealo.com/folder/Product/204063/1/204063102/s1_produktbild_mobil/hisense-wd3s8043bw3.jpg",
+   "pros": [
+    "gute Energieeffizienz",
+    "leise",
+    "mit Dampffunktion"
+   ],
+   "cons": [
+    "kein Outdoor- oder Daunenwarenprogramm"
+   ],
+   "test_grade": null
+  },
+  {
+   "id": "qvF7-y_UHWZJ4-FdLhH6g",
+   "productRef": "pr.v1.k1.qvF7-y_UHWZJ4-FdLhH6g8KG8tzyDXUnQuiFAROE3GFn18oTRw",
+   "brand": "Gorenje",
+   "model": "WD2PA854ADW/DE",
+   "name": "Gorenje WD2PA854ADW/DE",
+   "type": "washer_dryer",
+   "specs": {
+    "capacity_kg": 8.0,
+    "width_cm": 59.5,
+    "depth_cm": 51.0,
+    "noise_spin_db": 72.0,
+    "energy_class": "D",
+    "max_rpm": 1400.0
+   },
+   "features": [
+    "WiFi / app"
+   ],
+   "rating": null,
+   "review_count": null,
+   "listing_price": 436.0,
+   "offers": [
+    {
+     "shop": "homeofkitchen.shop",
+     "shop_rating": 4.8,
+     "price": 407.0,
+     "shipping": 69.0,
+     "total": 476.0,
+     "delivery": "Fr. 04.12.–Do. 10.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=6ff3f47cccbbc71bd2d0f6716112ca2f&categoryId=3959&pos=1&price=407.00&productid=206283248&sid=320852&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "handelspunkt-schlema.de",
+     "shop_rating": 4.67,
+     "price": 436.0,
+     "shipping": 40.0,
+     "total": 476.0,
+     "delivery": "Fr. 04.12.–Mo. 07.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=8699bb78e7d1028578e0257a286ec82c&categoryId=3959&pos=2&price=436.00&productid=206283248&sid=3500&type=offer&media=ipc-public-mcp"
+    },
+    {
+     "shop": "elektrodiscounter24.com",
+     "shop_rating": 4.85,
+     "price": 483.02,
+     "shipping": 99.0,
+     "total": 582.02,
+     "delivery": "Di. 01.12.–Mo. 07.12.2026",
+     "in_stock": true,
+     "free_return_days": null,
+     "url": "https://www.idealo.de/relocator/relocate?offerKey=5573a7da73bdbb56e5627cb7314d609a&categoryId=3959&pos=3&price=483.02&productid=206283248&sid=335193&type=offer&media=ipc-public-mcp"
+    }
+   ],
+   "total_offer_count": 7,
+   "price_history": [
+    {
+     "date": "2026-10-28",
+     "price": 342.1
+    },
+    {
+     "date": "2026-10-29",
+     "price": 391.87
+    },
+    {
+     "date": "2026-10-30",
+     "price": 399.7
+    },
+    {
+     "date": "2026-10-31",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-02",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-03",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-04",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-05",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-06",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-07",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-08",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-09",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-10",
+     "price": 379.98
+    },
+    {
+     "date": "2026-11-11",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-14",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 379.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 379.98
+    },
+    {
+     "date": "2026-11-17",
+     "price": 379.98
+    },
+    {
+     "date": "2026-11-18",
+     "price": 379.98
+    },
+    {
+     "date": "2026-11-19",
+     "price": 379.98
+    },
+    {
+     "date": "2026-11-20",
+     "price": 379.98
+    },
+    {
+     "date": "2026-11-21",
+     "price": 379.98
+    },
+    {
+     "date": "2026-11-22",
+     "price": 379.98
+    },
+    {
+     "date": "2026-11-23",
+     "price": 379.97
+    },
+    {
+     "date": "2026-11-24",
+     "price": 379.98
+    },
+    {
+     "date": "2026-11-25",
+     "price": 379.98
+    },
+    {
+     "date": "2026-11-26",
+     "price": 379.98
+    },
+    {
+     "date": "2026-11-27",
+     "price": 407.0
+    }
+   ],
+   "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/206283248_-wd2pa854adw-de-gorenje.html",
+   "image": "https://cdn.idealo.com/folder/Product/206283/2/206283248/s1_produktbild_mobil/gorenje-wd2pa854adw-de.jpg",
+   "pros": [
+    "energieeffizienzklasse A beim Waschen (33 kWh/100 Zyklen)",
+    "inverter-motor; schleuderlautstärke 72 dB(A)",
+    "WLAN-steuerung per ConnectLife-app möglich"
+   ],
+   "cons": [
+    "energieeffizienzklasse D beim trocknen (266 kWh/100 Zyklen)",
+    "programmdauer 7:59 h beim waschen & trocknen"
+   ],
+   "test_grade": null
+  }
+ ]
+}
