@@ -1,1 +1,10 @@
 introducing smart agent similar to rufus that gathers info from all the websites and answers, if he has no answer, suggests to go on the website and ask there. it also suggests a better product when you're looking for a specific feature
+1. Frontend (full stack): chat widget on the product page, default question buttons, alternative product card, price chart and the "Yes" button for the alert.
+
+2. Agent and orchestration (backend): Claude agent with the Idealo MCP tools, generating questions relevant to the product, answer logic and routing (meets or doesn't meet the requirement).
+
+3. Retailer info and alternatives (backend): reading product pages on seller sites, and finding alternative products in the same price range with similar features.
+
+4. Prices and alerts (backend or data): price history analysis, 15-day lowest-price forecast, and one-click alert creation via MCP.
+
+5. You, PM and demo: lock the API contract between frontend and agent right away, then integration, testing the demo path, the presentation and the pitch.
