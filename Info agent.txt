@@ -8,3 +8,6 @@ introducing smart agent similar to rufus that gathers info from all the websites
 4. Prices and alerts (backend or data): price history analysis, 15-day lowest-price forecast, and one-click alert creation via MCP.
 
 5. You, PM and demo: lock the API contract between frontend and agent right away, then integration, testing the demo path, the presentation and the pitch.
+
+https://claude.ai/artifact/7qAk1jwwoxueW9ujAku3ao#slide-5fa874903d96
+
