@@ -1,0 +1,96 @@
+{
+    "name": "Askalo",
+    "description": "AI shopping advisor on live idealo price-comparison data (Germany): shortlists with reasons, buy-now-or-wait verdicts from 30-day price history, comparisons and shop offers. Deterministic scoring; never invents specs.",
+    "url": "https://idealo-shopping-advisor.lovable.app/api/public/askalo",
+    "version": "0.7.0",
+    "protocolVersion": "0.2",
+    "provider": {
+        "organization": "Team DeltaForce (AI Agents Berlin Agentic Commerce hackathon)",
+        "note": "Hackathon prototype, not official idealo"
+    },
+    "documentationUrl": "https://idealo-shopping-advisor.lovable.app/api/public/askalo",
+    "capabilities": {
+        "streaming": false,
+        "pushNotifications": false,
+        "stateTransitionHistory": false
+    },
+    "authentication": {
+        "schemes": [
+            "none"
+        ]
+    },
+    "defaultInputModes": [
+        "application/json",
+        "text/plain"
+    ],
+    "defaultOutputModes": [
+        "application/json"
+    ],
+    "rateLimits": {
+        "note": "Shared upstream budget: ~150 idealo calls/hour, responses cached 120 s. One shortlist request uses up to 6 upstream calls. HTTP 429 when exhausted."
+    },
+    "endpoints": {
+        "rest": "https://idealo-shopping-advisor.lovable.app/api/public/askalo",
+        "mcp": "https://idealo-shopping-advisor.lovable.app/api/public/askalo/mcp",
+        "agent_card": "https://idealo-shopping-advisor.lovable.app/.well-known/agent.json"
+    },
+    "skills": [
+        {
+            "id": "shortlist",
+            "name": "Shortlist",
+            "description": "Top 3 products for a need, with reasons, pros/cons, key specs and verdict.",
+            "examples": [
+                {
+                    "input": {
+                        "query": "noise cancelling headphones",
+                        "budget_max": 300
+                    },
+                    "output": "{ok, picks:[{rank, name, price_eur, score, reasons, verdict}], ...}"
+                }
+            ]
+        },
+        {
+            "id": "buy_or_wait",
+            "name": "Buy now or wait",
+            "description": "Verdict from idealo 30-day price history: buy_now / fair / wait with current, low30d, pct_above_low.",
+            "examples": [
+                {
+                    "input": {
+                        "query": "iPhone 16",
+                        "intent": "buy_or_wait"
+                    },
+                    "output": "{picks:[{name, verdict:{label:'wait', current:738, low30d:648, pct_above_low:13.9}}], offers:[...]}"
+                }
+            ]
+        },
+        {
+            "id": "compare",
+            "name": "Compare",
+            "description": "Side-by-side table of the top 3 matches.",
+            "examples": [
+                {
+                    "input": {
+                        "query": "robot vacuums",
+                        "intent": "compare"
+                    },
+                    "output": "{picks:[...], comparison:{columns, rows}}"
+                }
+            ]
+        },
+        {
+            "id": "offers",
+            "name": "Offers",
+            "description": "Top 5 live shop offers (shop, price, delivery, url) for the best match or a productRef.",
+            "examples": [
+                {
+                    "input": {
+                        "query": "Kaffeevollautomat",
+                        "budget_max": 400,
+                        "intent": "offers"
+                    },
+                    "output": "{offers:[{shop, price_eur, delivery, url}]}"
+                }
+            ]
+        }
+    ]
+}
