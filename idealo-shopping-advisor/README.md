@@ -1,4 +1,4 @@
-# idealo Shopping Advisor
+# Askalo – AI Shopping Advisor on idealo data
 
 A Rufus-style agentic shopping assistant for [idealo](https://www.idealo.de), built for the idealo Agentic Commerce hackathon (AI Agents Berlin, 27 Nov 2026).
 
@@ -7,7 +7,7 @@ A Rufus-style agentic shopping assistant for [idealo](https://www.idealo.de), bu
 
 > Hackathon prototype, not an official idealo product.
 
-The advisor starts from a blank, multi-product home ("Was suchst du?"). It searches the live idealo catalogue via the [idealo MCP](https://mcp.idealo.com/mcp), asks only the clarifying questions it needs, then returns a shortlist with reasons, a comparison, current offers, 30-day price history, and a buy / consider-waiting verdict.
+Askalo (the advisor) starts from a blank, multi-product home ("Was suchst du?"). It searches the live idealo catalogue via the [idealo MCP](https://mcp.idealo.com/mcp), asks only the clarifying questions it needs, then returns a shortlist with reasons, a comparison, current offers, 30-day price history, and a buy / consider-waiting verdict.
 
 ## Architecture
 
@@ -28,7 +28,7 @@ Browser (idealo-styled page)
                             (used if the live proxy is rate-limited or down)
 ```
 
-- **Published UI** lives on Lovable (`public/advisor.html`). The snapshot of the current page in this repo is `lovable/advisor_v6.html` (v5 and v4 kept as history).
+- **Published UI** lives on Lovable (`public/advisor.html`). The snapshot of the current page in this repo is `lovable/advisor_v7.html` (Askalo branding; v6, v5 and v4 kept as history).
 - **Scoring, offer verification, and the buy/wait verdict are deterministic** (rule-based). The published app does not call an LLM and does not expose API keys.
 - **Local FastAPI app** (`server.py` + `static/`) is the original MVP used for development and the T01–T10 evals. It can run against the snapshot / demo catalogue without any MCP token.
 - An earlier Supabase Edge Function draft is kept under `lovable/edge/` (10-minute cache, 80 calls/h). The **deployed** path is the in-app server route under `lovable-app/` (2-minute cache, 150 calls/h).
@@ -93,7 +93,8 @@ idealo-shopping-advisor/
   static/                              # local UI
   data/                                # demo catalogue + event log
   live/snapshot.json                   # MCP snapshot fallback (plus search/detail cache)
-  lovable/advisor_v6.html              # current published-page snapshot
+  lovable/advisor_v7.html              # current published-page snapshot (Askalo)
+  lovable/advisor_v6.html              # previous version (rollback)
   lovable/advisor_v5.html, advisor_v4_published.html
   lovable/edge/                        # earlier edge-function draft (not deployed)
   lovable-app/                         # deployed /api/public/idealo-live source
